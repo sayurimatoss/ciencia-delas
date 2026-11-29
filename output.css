@@ -548,6 +548,9 @@
   .py-24 {
     padding-block: calc(var(--spacing) * 24);
   }
+  .pt-20 {
+    padding-top: calc(var(--spacing) * 20);
+  }
   .pr-5 {
     padding-right: calc(var(--spacing) * 5);
   }
