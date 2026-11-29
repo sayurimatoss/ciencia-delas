@@ -13,6 +13,8 @@
 
 <body class="m-0">
 
+    <!-- CABEÇALHO -->
+
     <header id="cabecalho"
         class="fixed top-0 left-0 z-50 w-full px-8 py-5 bg-transparent text-white transition-colors duration-300">
 
@@ -57,12 +59,142 @@
         </section>
 
 
-        <!-- APRESENTAÇÃO -->
+        <!-- CONTEÚDO PRINCIPAL -->
 
-        <section id="sobre"
-            class="relative z-20 min-h-screen bg-white px-8 py-24">
+        <section id="sobre" class="relative z-20 bg-white px-8 py-24">
+
+
+            <!-- carrossel de curiosidades -->
 
             <div class="mx-auto max-w-6xl">
+
+                <div class="mb-10">
+
+                    <p class="text-sm font-semibold uppercase tracking-widest text-purple-700">
+                        Explore e descubra
+                    </p>
+
+                    <h2 class="mt-3 text-3xl font-semibold text-neutral-900 md:text-4xl">
+                        Você sabia?
+                    </h2>
+
+                </div>
+
+
+                <div class="overflow-hidden">
+
+                    <div id="carrossel" class="flex gap-6">
+
+                        <!-- curiosidade 1: Marie Curie -->
+
+                        <article class="w-[85vw] shrink-0 border-t-2 border-purple-700 py-6 md:w-[calc((100%-3rem)/3)]">
+
+                            <span class="text-sm text-neutral-500">
+                                01 · Física
+                            </span>
+
+                            <h3 class="mt-5 text-2xl font-semibold text-neutral-900">
+                                Nem o tempo apagou os efeitos de suas pesquisas.
+                            </h3>
+
+                            <p class="mt-4 leading-relaxed text-neutral-600">
+                                Os cadernos de anotações de Marie Curie, usados há mais de um século, ainda são altamente radioativos 
+                                e precisam ser guardados em caixas revestidas de chumbo.
+                            </p>
+
+                        </article>
+
+
+                        <!-- curiosidade 2: Ada Lovelace -->
+
+                        <article class="w-[85vw] shrink-0 border-t-2 border-purple-700 py-6 md:w-[calc((100%-3rem)/3)]">
+
+                            <span class="text-sm text-neutral-500">
+                                02 · Computação
+                            </span>
+
+                            <h3 class="mt-5 text-2xl font-semibold text-neutral-900">
+                                O primeiro algoritmo nasceu antes dos computadores.
+                            </h3>
+
+                            <p class="mt-4 leading-relaxed text-neutral-600">
+                               Antes mesmo da existência dos computadores modernos, Ada Lovelace escreveu um 
+                               algoritmo para uma máquina que ainda seria construída. Por isso, é considerada 
+                               a primeira programadora da história.
+                            </p>
+
+                        </article>
+
+
+                        <!-- curiosidade 3: Caroline Herschel -->
+
+                        <article class="w-[85vw] shrink-0 border-t-2 border-purple-700 py-6 md:w-[calc((100%-3rem)/3)]">
+
+                            <span class="text-sm text-neutral-500">
+                                03 · Astronomia
+                            </span>
+
+                            <h3 class="mt-5 text-2xl font-semibold text-neutral-900">
+                                Ela encontrou estrelas onde poucos olhavam.
+                            </h3>
+
+                            <p class="mt-4 leading-relaxed text-neutral-600">
+                               Você sabia que Caroline, além de descobrir oito cometas entre 1786 e 1797, também foi também a primeira mulher a 
+                               receber um salário oficial por seu trabalho científico?
+                            </p>
+
+                        </article>
+
+
+                        <!-- curiosidade 4: Jocelyn Bell Burnell -->
+
+                        <article class="w-[85vw] shrink-0 border-t-2 border-purple-700 py-6 md:w-[calc((100%-3rem)/3)]">
+
+                            <span class="text-sm text-neutral-500">
+                                04 · Astrofísica
+                            </span>
+
+                            <h3 class="mt-5 text-2xl font-semibold text-neutral-900">
+                                Um sinal misterioso revelou um novo fenômeno no universo.
+                            </h3>
+
+                            <p class="mt-4 leading-relaxed text-neutral-600">
+                                Em 1967, Jocelyn identificou sinais de rádio que vinham de pulsares, estrelas de nêutrons em 
+                                rápida rotação. Sua descoberta revolucionou a astronomia.
+                            </p>
+
+                        </article>
+
+
+                        <!-- curiosidade 5: Cecilia Payne-Gaposchkin -->
+
+                        <article class="w-[85vw] shrink-0 border-t-2 border-purple-700 py-6 md:w-[calc((100%-3rem)/3)]">
+
+                            <span class="text-sm text-neutral-500">
+                                05 · Astronomia
+                            </span>
+
+                            <h3 class="mt-5 text-2xl font-semibold text-neutral-900">
+                                Ela descobriu do que as estrelas realmente são feitas.
+                            </h3>
+
+                            <p class="mt-4 leading-relaxed text-neutral-600">
+                                Em 1925, Cecilia demonstrou que as estrelas são compostas principalmente por hidrogênio e hélio. 
+                                Sua conclusão foi inicialmente contestada, mas acabou confirmada.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- APRESENTAÇÃO DO PROJETO -->
+
+            <div class="mx-auto mt-32 max-w-6xl">
 
                 <h2 class="text-3xl font-semibold text-neutral-900 md:text-5xl">
                     Conheça o Ciência Delas
@@ -96,7 +228,10 @@
     </main>
 
 
+    <!-- JAVASCRIPT -->
+
     <script src="./js/script.js"></script>
 
 </body>
+
 </html>
