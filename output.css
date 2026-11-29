@@ -252,6 +252,12 @@
   .z-50 {
     z-index: 50;
   }
+  .col-span-1 {
+    grid-column: span 1 / span 1;
+  }
+  .col-span-2 {
+    grid-column: span 2 / span 2;
+  }
   .m-0 {
     margin: 0px;
   }
@@ -285,6 +291,9 @@
   .box-border {
     box-sizing: border-box;
   }
+  .block {
+    display: block;
+  }
   .flex {
     display: flex;
   }
@@ -294,8 +303,14 @@
   .table {
     display: table;
   }
+  .aspect-\[2\/1\] {
+    aspect-ratio: 2/1;
+  }
   .h-8 {
     height: calc(var(--spacing) * 8);
+  }
+  .h-64 {
+    height: calc(var(--spacing) * 64);
   }
   .h-fit {
     height: fit-content;
@@ -308,6 +323,9 @@
   }
   .min-h-screen {
     min-height: 100vh;
+  }
+  .w-1\/2 {
+    width: calc(1 / 2 * 100%);
   }
   .w-6 {
     width: calc(var(--spacing) * 6);
@@ -365,6 +383,12 @@
   .resize {
     resize: both;
   }
+  .grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
   .grid-cols-\[40px_minmax\(0\,1fr\)\] {
     grid-template-columns: 40px minmax(0,1fr);
   }
@@ -394,6 +418,9 @@
   }
   .justify-center {
     justify-content: center;
+  }
+  .justify-end {
+    justify-content: flex-end;
   }
   .gap-5 {
     gap: calc(var(--spacing) * 5);
@@ -481,11 +508,17 @@
   .px-3 {
     padding-inline: calc(var(--spacing) * 3);
   }
+  .px-5 {
+    padding-inline: calc(var(--spacing) * 5);
+  }
   .px-6 {
     padding-inline: calc(var(--spacing) * 6);
   }
   .px-8 {
     padding-inline: calc(var(--spacing) * 8);
+  }
+  .py-3 {
+    padding-block: calc(var(--spacing) * 3);
   }
   .py-5 {
     padding-block: calc(var(--spacing) * 5);
@@ -607,6 +640,15 @@
     transition-duration: 300ms;
   }
   @media (hover: hover) {
+    :is(:where(.group):hover .group-hover\:bg-neutral-200) {
+      background-color: var(--color-neutral-200);
+    }
+    :is(:where(.group):hover .group-hover\:text-purple-700) {
+      color: var(--color-purple-700);
+    }
+    .hover\:bg-neutral-200:hover {
+      background-color: var(--color-neutral-200);
+    }
     .hover\:text-purple-700:hover {
       color: var(--color-purple-700);
     }
