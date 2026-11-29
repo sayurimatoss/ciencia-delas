@@ -1,20 +1,102 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link href="./output.css" rel="stylesheet">
+
     <title>Ciência Delas</title>
 </head>
 
-<body>
+<body class="m-0">
 
-    <h1 class="text-4xl font-bold text-purple-600">
-        Ciência Delas
-    </h1>
-    <p>Conhecimento, ciência e mulheres que transformam o mundo.</p>
+    <header id="cabecalho"
+        class="fixed top-0 left-0 z-50 w-full px-8 py-5 bg-transparent text-white transition-colors duration-300">
+
+        <nav class="flex items-center justify-between">
+
+            <a href="#inicio" class="text-lg font-semibold tracking-wide">
+                CIÊNCIA DELAS
+            </a>
+
+            <div class="flex items-center gap-8 text-sm">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#projetos">Projetos</a>
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- CAPA -->
+
+        <section id="inicio"
+            class="relative flex min-h-screen items-center justify-center bg-neutral-800 bg-cover bg-center">
+
+            <div class="absolute inset-0 bg-black/30"></div>
+
+            <div class="relative z-10 px-6 text-center text-white">
+
+                <h1 class="text-5xl font-semibold md:text-7xl">
+                    Ciência Delas
+                </h1>
+
+                <p class="mt-5 text-base md:text-lg">
+                    Conhecimento, ciência e mulheres que transformam o mundo.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- APRESENTAÇÃO -->
+
+        <section id="sobre"
+            class="relative z-20 min-h-screen bg-white px-8 py-24">
+
+            <div class="mx-auto max-w-6xl">
+
+                <h2 class="text-3xl font-semibold text-neutral-900 md:text-5xl">
+                    Conheça o Ciência Delas
+                </h2>
+
+                <p class="mt-8 max-w-2xl text-lg leading-relaxed text-neutral-700">
+                    Um espaço dedicado à ciência, ao conhecimento
+                    e às mulheres que transformam o mundo.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJETOS -->
+
+        <section id="projetos"
+            class="relative z-20 bg-neutral-100 px-8 py-24">
+
+            <div class="mx-auto max-w-6xl">
+
+                <h2 class="text-3xl font-semibold text-neutral-900 md:text-5xl">
+                    Nossos projetos
+                </h2>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="./js/script.js"></script>
 
 </body>
-
 </html>
