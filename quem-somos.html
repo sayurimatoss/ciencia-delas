@@ -1,4 +1,4 @@
-```html
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -8,7 +8,7 @@
 
     <link href="./output.css" rel="stylesheet">
 
-    <title>Ciência Delas | Quem Somos</title>
+    <title>Ciência & Caliban | Quem Somos</title>
 </head>
 
 <body class="m-0 bg-[#F1F1EF] text-[#343A3C]">
@@ -20,14 +20,28 @@
 
         <nav class="flex items-center justify-between">
 
-            <a href="./index.html" class="text-lg font-semibold tracking-wide">
-                Projeto Integrador
-            </a>
+            <div class="flex items-center gap-3">
+
+                <a href="./index.html" class="flex items-center">
+                    <img src="./img/logo.png"
+                        alt="Logo do Instituto Olivia Caliban"
+                        class="h-14 w-14 object-contain">
+                </a>
+
+                <button id="btn-idioma"
+                    class="flex h-14 w-14 items-center justify-center rounded-md bg-[#A9D9D8] text-lg font-bold text-[#343A3C] transition-colors duration-300 hover:bg-[#278D8D]">
+                    EN
+                </button>
+
+            </div>
 
             <div class="flex items-center gap-8 text-sm">
-                <a href="./index.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Início</a>
-                <a href="./sobre.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Sobre</a>
-                <a href="./quem-somos.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Quem Somos</a>
+                <a href="./index.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Início" data-en="Home">Início</a>
+                <a href="./sobre.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Sobre" data-en="About">Sobre</a>
+                <a href="./quem-somos.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Quem Somos" data-en="Our Team">Quem Somos</a>
             </div>
 
         </nav>
@@ -48,17 +62,20 @@
                     aria-label="Navegação das partes">
 
                     <a href="./index.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Trajetórias" data-en="Journeys">
                         Trajetórias
                     </a>
 
                     <a href="./parte-2.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Presença" data-en="Presence">
                         Presença
                     </a>
 
                     <a href="./parte-3.html"
-                        class="px-3 py-5 whitespace-nowrap">
+                        class="px-3 py-5 whitespace-nowrap"
+                        data-pt="Pesquisa" data-en="Research">
                         Pesquisa
                     </a>
 
@@ -76,13 +93,16 @@
 
                     <div class="mb-16 max-w-4xl">
 
-                        <h1 class="mb-7 text-5xl font-semibold leading-tight text-[#343A3C]">
+                        <h1 class="mb-7 text-5xl font-semibold leading-tight text-[#343A3C]"
+                            data-pt="Quem somos" data-en="Who We Are">
                             Quem somos
                         </h1>
 
                         <div class="mb-8 h-1 w-20 bg-[#70BFC0]"></div>
 
-                        <p class="text-xl leading-relaxed text-[#50585A]">
+                        <p class="text-xl leading-relaxed text-[#50585A]"
+                            data-pt="Somos estudantes do IFSP Campus Caraguatatuba e desenvolvemos este projeto com o objetivo de falar sobre a participação das mulheres na ciência. Ao longo do trabalho, reunimos histórias, conquistas e informações para mostrar a importância dessas mulheres e conhecer um pouco mais sobre os desafios que ainda existem nesse meio."
+                            data-en="We are students at the IFSP Caraguatatuba Campus, and we developed this project to discuss women's participation in science. Throughout this work, we have brought together stories, achievements and information to highlight the importance of these women and learn more about the challenges that still exist in this field.">
                             Somos estudantes do IFSP Campus Caraguatatuba e desenvolvemos este projeto com o objetivo de falar sobre a participação das mulheres na ciência. Ao longo do trabalho, reunimos histórias, conquistas e informações para mostrar a importância dessas mulheres e conhecer um pouco mais sobre os desafios que ainda existem nesse meio.
                         </p>
 
@@ -94,7 +114,8 @@
 
                         <div class="mb-8">
 
-                            <h2 class="text-3xl font-semibold text-[#343A3C]">
+                            <h2 class="text-3xl font-semibold text-[#343A3C]"
+                                data-pt="Integrantes" data-en="Team Members">
                                 Integrantes
                             </h2>
 
@@ -136,12 +157,14 @@
 
                         <div class="border border-[#D2D8D7] bg-[#E2E4E3] p-8 md:p-10">
 
-                            <p class="mb-3 text-sm font-semibold uppercase tracking-[0.15em] text-[#287477]">
+                            <p class="mb-3 text-sm font-semibold uppercase tracking-[0.15em] text-[#287477]"
+                                data-pt="Orientação" data-en="Supervision">
                                 Orientação
                             </p>
 
-                            <h2 class="mb-5 text-2xl font-semibold text-[#343A3C]">
-                                Professor responsável
+                            <h2 class="mb-5 text-2xl font-semibold text-[#343A3C]"
+                                data-pt="Professor orientador" data-en="Project Supervisor">
+                                Professor orientador
                             </h2>
 
                             <p class="text-xl font-medium text-[#50585A]">
@@ -156,11 +179,14 @@
 
                     <section class="border-t border-[#C8CECE] pt-10">
 
-                        <p class="mb-3 text-sm font-semibold uppercase tracking-[0.15em] text-[#287477]">
+                        <p class="mb-3 text-sm font-semibold uppercase tracking-[0.15em] text-[#287477]"
+                            data-pt="Instituição" data-en="Institution">
                             Instituição
                         </p>
 
-                        <h2 class="text-2xl font-semibold text-[#343A3C]">
+                        <h2 class="text-2xl font-semibold text-[#343A3C]"
+                            data-pt="Instituto Federal de São Paulo"
+                            data-en="Federal Institute of São Paulo">
                             Instituto Federal de São Paulo
                         </h2>
 
@@ -177,7 +203,8 @@
                 <footer class="flex justify-center border-t border-[#C8CECE] bg-[#E2E4E3] px-8 py-5">
 
                     <a href="#inicio"
-                        class="rounded-md border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]">
+                        class="rounded-md border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]"
+                        data-pt="Voltar para o topo" data-en="Back to top">
                         Voltar para o topo
                     </a>
 
@@ -189,7 +216,8 @@
 
     </main>
 
+    <script src="./js/idioma.js"></script>
+
 </body>
 
 </html>
-```

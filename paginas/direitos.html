@@ -8,7 +8,7 @@
 
     <link href="../output.css" rel="stylesheet">
 
-    <title>Ciência Delas | Direitos e Políticas Públicas</title>
+    <title>Ciência & Caliban | Direitos e Políticas Públicas</title>
 </head>
 
 <body class="m-0 bg-[#F1F1EF] text-[#343A3C]">
@@ -20,14 +20,28 @@
 
         <nav class="flex items-center justify-between">
 
-            <a href="../index.html" class="text-lg font-semibold tracking-wide">
-                Projeto Integrador
-            </a>
+            <div class="flex items-center gap-3">
+
+                <a href="../index.html" class="flex items-center">
+                    <img src="../img/logo.png"
+                        alt="Logo do Instituto Olivia Caliban"
+                        class="h-14 w-14 object-contain">
+                </a>
+
+                <button id="btn-idioma"
+                    class="flex h-14 w-14 items-center justify-center rounded-md bg-[#A9D9D8] text-lg font-bold text-[#343A3C] transition-colors duration-300 hover:bg-[#278D8D]">
+                    EN
+                </button>
+
+            </div>
 
             <div class="flex items-center gap-8 text-sm">
-                <a href="../index.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Início</a>
-                <a href="../sobre.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Sobre</a>
-                <a href="../quem-somos.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Quem Somos</a>
+                <a href="../index.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Início" data-en="Home">Início</a>
+                <a href="../sobre.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Sobre" data-en="About">Sobre</a>
+                <a href="../quem-somos.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Quem Somos" data-en="Our Team">Quem Somos</a>
             </div>
 
         </nav>
@@ -44,21 +58,24 @@
 
             <aside class="relative h-full border-r border-[#C8CECE] bg-[#E2E4E3]">
 
-                 <nav class="sticky top-20 flex flex-col text-sm font-semibold tracking-wide text-[#285F62]"
+                <nav class="sticky top-20 flex flex-col text-sm font-semibold tracking-wide text-[#285F62]"
                     aria-label="Navegação das partes">
 
-                    <a href="./index.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                    <a href="../index.html"
+                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Trajetórias" data-en="Journeys">
                         Trajetórias
                     </a>
 
-                    <a href="./parte-2.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                    <a href="../parte-2.html"
+                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Presença" data-en="Presence">
                         Presença
                     </a>
 
-                    <a href="./parte-3.html"
-                        class="px-3 py-5 whitespace-nowrap">
+                    <a href="../parte-3.html"
+                        class="px-3 py-5 whitespace-nowrap"
+                        data-pt="Pesquisa" data-en="Research">
                         Pesquisa
                     </a>
 
@@ -76,15 +93,20 @@
 
                     <section class="mb-16">
 
-                        <p class="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-[#278D8D]">
+                        <p class="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-[#278D8D]"
+                            data-pt="Política" data-en="Politics">
                             Política
                         </p>
 
-                        <h1 class="mb-8 text-4xl font-bold leading-tight text-[#343A3C]">
+                        <h1 class="mb-8 text-4xl font-bold leading-tight text-[#343A3C]"
+                            data-pt="Direitos, proteção e oportunidades para mulheres"
+                            data-en="Rights, Protection and Opportunities for Women">
                             Direitos, proteção e oportunidades para mulheres
                         </h1>
 
-                        <p class="max-w-4xl text-lg leading-relaxed text-[#50585A]">
+                        <p class="max-w-4xl text-lg leading-relaxed text-[#50585A]"
+                            data-pt="No Brasil, diferentes leis e programas foram criados para combater a violência de gênero, proteger direitos e ampliar oportunidades. Essas medidas incluem instrumentos jurídicos, serviços de atendimento, qualificação profissional e políticas de autonomia econômica."
+                            data-en="In Brazil, various laws and programs have been created to combat gender-based violence, protect rights and expand opportunities. These measures include legal instruments, support services, professional training and policies promoting economic independence.">
                             No Brasil, diferentes leis e programas foram criados para combater a violência de gênero,
                             proteger direitos e ampliar oportunidades. Essas medidas incluem instrumentos jurídicos,
                             serviços de atendimento, qualificação profissional e políticas de autonomia econômica.
@@ -97,7 +119,9 @@
                     <section class="mb-16">
 
                         <div class="mb-8">
-                            <h2 class="text-2xl font-bold text-[#343A3C]">
+                            <h2 class="text-2xl font-bold text-[#343A3C]"
+                                data-pt="Leis de proteção às mulheres"
+                                data-en="Laws Protecting Women">
                                 Leis de proteção às mulheres
                             </h2>
                         </div>
@@ -105,11 +129,15 @@
                         <div class="grid grid-cols-2 gap-8">
 
                             <article class="border border-[#C8CECE] bg-[#E5E6E4] p-7">
-                                <h3 class="mb-4 text-xl font-semibold text-[#285F62]">
+                                <h3 class="mb-4 text-xl font-semibold text-[#285F62]"
+                                    data-pt="Lei Maria da Penha"
+                                    data-en="Maria da Penha Law">
                                     Lei Maria da Penha
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="A Lei nº 11.340/2006 estabelece mecanismos de prevenção e proteção contra a violência doméstica e familiar, incluindo medidas protetivas de urgência para garantir a segurança das mulheres."
+                                    data-en="Law No. 11,340/2006 establishes mechanisms to prevent and protect against domestic and family violence, including urgent protective measures to ensure women's safety.">
                                     A Lei nº 11.340/2006 estabelece mecanismos de prevenção e proteção contra a violência
                                     doméstica e familiar, incluindo medidas protetivas de urgência para garantir a segurança
                                     das mulheres.
@@ -117,11 +145,15 @@
                             </article>
 
                             <article class="border border-[#C8CECE] bg-[#E5E6E4] p-7">
-                                <h3 class="mb-4 text-xl font-semibold text-[#285F62]">
+                                <h3 class="mb-4 text-xl font-semibold text-[#285F62]"
+                                    data-pt="Lei do Feminicídio"
+                                    data-en="Femicide Law">
                                     Lei do Feminicídio
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="A Lei nº 14.994/2024 tornou o feminicídio um crime autônomo, estabelecendo pena de 20 a 40 anos de reclusão. A medida reforça o reconhecimento e o enfrentamento desse tipo de violência."
+                                    data-en="Law No. 14,994/2024 made femicide an autonomous crime, establishing a prison sentence of 20 to 40 years. This measure reinforces the recognition and fight against this type of violence.">
                                     A Lei nº 14.994/2024 tornou o feminicídio um crime autônomo, estabelecendo pena de
                                     20 a 40 anos de reclusão. A medida reforça o reconhecimento e o enfrentamento desse
                                     tipo de violência.
@@ -137,7 +169,9 @@
                     <section class="mb-16">
 
                         <div class="mb-8">
-                            <h2 class="text-2xl font-bold text-[#343A3C]">
+                            <h2 class="text-2xl font-bold text-[#343A3C]"
+                                data-pt="Outras leis e mecanismos de proteção"
+                                data-en="Other Laws and Protection Mechanisms">
                                 Outras leis e mecanismos de proteção
                             </h2>
                         </div>
@@ -145,44 +179,60 @@
                         <div class="space-y-5">
 
                             <article class="border-b border-[#C8CECE] pb-5">
-                                <h3 class="mb-2 text-lg font-semibold text-[#285F62]">
+                                <h3 class="mb-2 text-lg font-semibold text-[#285F62]"
+                                    data-pt="Lei do Minuto Seguinte — Lei nº 12.845/2013"
+                                    data-en="The Next Minute Law — Law No. 12,845/2013">
                                     Lei do Minuto Seguinte — Lei nº 12.845/2013
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="Determina atendimento obrigatório e integral às pessoas em situação de violência sexual nos hospitais do Sistema Único de Saúde (SUS)."
+                                    data-en="Requires mandatory and comprehensive care for people who have experienced sexual violence in hospitals within Brazil's Unified Health System (SUS).">
                                     Determina atendimento obrigatório e integral às pessoas em situação de violência
                                     sexual nos hospitais do Sistema Único de Saúde (SUS).
                                 </p>
                             </article>
 
                             <article class="border-b border-[#C8CECE] pb-5">
-                                <h3 class="mb-2 text-lg font-semibold text-[#285F62]">
+                                <h3 class="mb-2 text-lg font-semibold text-[#285F62]"
+                                    data-pt="Lei nº 13.718/2018"
+                                    data-en="Law No. 13,718/2018">
                                     Lei nº 13.718/2018
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="Criminalizou a importunação sexual, contribuindo para o enfrentamento de práticas de violência e desrespeito à liberdade sexual."
+                                    data-en="Criminalized sexual harassment, contributing to efforts to address acts of violence and violations of sexual freedom.">
                                     Criminalizou a importunação sexual, contribuindo para o enfrentamento de práticas
                                     de violência e desrespeito à liberdade sexual.
                                 </p>
                             </article>
 
                             <article class="border-b border-[#C8CECE] pb-5">
-                                <h3 class="mb-2 text-lg font-semibold text-[#285F62]">
+                                <h3 class="mb-2 text-lg font-semibold text-[#285F62]"
+                                    data-pt="Lei do Stalking — Lei nº 14.132/2021"
+                                    data-en="Anti-Stalking Law — Law No. 14,132/2021">
                                     Lei do Stalking — Lei nº 14.132/2021
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="Introduziu o crime de perseguição reiterada, conhecido como stalking, no Código Penal brasileiro."
+                                    data-en="Introduced the crime of repeated stalking into the Brazilian Penal Code.">
                                     Introduziu o crime de perseguição reiterada, conhecido como stalking, no Código
                                     Penal brasileiro.
                                 </p>
                             </article>
 
                             <article class="border-b border-[#C8CECE] pb-5">
-                                <h3 class="mb-2 text-lg font-semibold text-[#285F62]">
+                                <h3 class="mb-2 text-lg font-semibold text-[#285F62]"
+                                    data-pt="Protocolo Não é Não — Lei nº 14.786/2023"
+                                    data-en="No Means No Protocol — Law No. 14,786/2023">
                                     Protocolo Não é Não — Lei nº 14.786/2023
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="Criou o protocolo Não é Não, voltado à prevenção do constrangimento e da violência contra mulheres em ambientes de entretenimento."
+                                    data-en="Created the No Means No Protocol, aimed at preventing harassment and violence against women in entertainment venues.">
                                     Criou o protocolo Não é Não, voltado à prevenção do constrangimento e da violência
                                     contra mulheres em ambientes de entretenimento.
                                 </p>
@@ -197,7 +247,9 @@
                     <section class="mb-16">
 
                         <div class="mb-8">
-                            <h2 class="text-2xl font-bold text-[#343A3C]">
+                            <h2 class="text-2xl font-bold text-[#343A3C]"
+                                data-pt="Programas de apoio e desenvolvimento"
+                                data-en="Support and Development Programs">
                                 Programas de apoio e desenvolvimento
                             </h2>
                         </div>
@@ -205,11 +257,15 @@
                         <div class="grid grid-cols-2 gap-8">
 
                             <article class="border border-[#C8CECE] bg-[#E5E6E4] p-8">
-                                <h3 class="mb-4 text-xl font-semibold text-[#285F62]">
+                                <h3 class="mb-4 text-xl font-semibold text-[#285F62]"
+                                    data-pt="Dignidade Menstrual"
+                                    data-en="Menstrual Dignity">
                                     Dignidade Menstrual
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="O Programa de Proteção e Promoção da Saúde e da Dignidade Menstrual busca ampliar o acesso a absorventes e à educação sobre saúde menstrual, contribuindo para a promoção da saúde e da dignidade."
+                                    data-en="The Program for the Protection and Promotion of Menstrual Health and Dignity seeks to expand access to menstrual products and education about menstrual health, contributing to health and dignity.">
                                     O Programa de Proteção e Promoção da Saúde e da Dignidade Menstrual busca ampliar
                                     o acesso a absorventes e à educação sobre saúde menstrual, contribuindo para a
                                     promoção da saúde e da dignidade.
@@ -217,11 +273,15 @@
                             </article>
 
                             <article class="border border-[#C8CECE] bg-[#E5E6E4] p-8">
-                                <h3 class="mb-4 text-xl font-semibold text-[#285F62]">
+                                <h3 class="mb-4 text-xl font-semibold text-[#285F62]"
+                                    data-pt="Programa Mulheres Mil"
+                                    data-en="Women a Thousand Program">
                                     Programa Mulheres Mil
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="Oferece qualificação profissional e tecnológica a mulheres em situação de vulnerabilidade socioeconômica, buscando ampliar oportunidades de formação e participação no mercado de trabalho."
+                                    data-en="Provides professional and technological training for women experiencing socioeconomic vulnerability, seeking to expand educational opportunities and participation in the job market.">
                                     Oferece qualificação profissional e tecnológica a mulheres em situação de
                                     vulnerabilidade socioeconômica, buscando ampliar oportunidades de formação e
                                     participação no mercado de trabalho.
@@ -237,12 +297,16 @@
                     <section class="mb-16">
 
                         <div class="mb-8">
-                            <h2 class="text-2xl font-bold text-[#343A3C]">
+                            <h2 class="text-2xl font-bold text-[#343A3C]"
+                                data-pt="Onde buscar ajuda e atendimento"
+                                data-en="Where to Find Help and Support">
                                 Onde buscar ajuda e atendimento
                             </h2>
                         </div>
 
-                        <p class="mb-8 max-w-4xl leading-relaxed text-[#50585A]">
+                        <p class="mb-8 max-w-4xl leading-relaxed text-[#50585A]"
+                            data-pt="Além das leis, existem serviços públicos destinados ao acolhimento, à orientação e ao encaminhamento de mulheres em situação de violência."
+                            data-en="In addition to laws, public services are available to provide support, guidance and referrals for women experiencing violence.">
                             Além das leis, existem serviços públicos destinados ao acolhimento, à orientação e ao
                             encaminhamento de mulheres em situação de violência.
                         </p>
@@ -250,22 +314,30 @@
                         <div class="grid grid-cols-2 gap-6">
 
                             <article class="border border-[#C8CECE] bg-[#E5E6E4] p-7">
-                                <h3 class="mb-3 text-lg font-semibold text-[#285F62]">
+                                <h3 class="mb-3 text-lg font-semibold text-[#285F62]"
+                                    data-pt="Casa da Mulher Brasileira"
+                                    data-en="Brazilian Women's House">
                                     Casa da Mulher Brasileira
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="Reúne serviços especializados de atendimento às mulheres em situação de violência, conforme a estrutura disponível em cada unidade."
+                                    data-en="Brings together specialized services for women experiencing violence, according to the facilities available at each location.">
                                     Reúne serviços especializados de atendimento às mulheres em situação de violência,
                                     conforme a estrutura disponível em cada unidade.
                                 </p>
                             </article>
 
                             <article class="border border-[#C8CECE] bg-[#E5E6E4] p-7">
-                                <h3 class="mb-3 text-lg font-semibold text-[#285F62]">
+                                <h3 class="mb-3 text-lg font-semibold text-[#285F62]"
+                                    data-pt="Central de Atendimento à Mulher — Ligue 180"
+                                    data-en="Women's Support Center — Call 180">
                                     Central de Atendimento à Mulher — Ligue 180
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="Oferece informações sobre direitos, recebe denúncias e encaminha situações aos órgãos responsáveis."
+                                    data-en="Provides information about rights, receives reports and refers cases to the responsible authorities.">
                                     Oferece informações sobre direitos, recebe denúncias e encaminha situações aos
                                     órgãos responsáveis.
                                 </p>
@@ -276,11 +348,14 @@
                         <div class="mt-6 flex items-center justify-between gap-6 bg-[#285F62] p-7 text-white">
 
                             <div>
-                                <h3 class="mb-2 text-lg font-semibold">
+                                <h3 class="mb-2 text-lg font-semibold"
+                                    data-pt="Emergências" data-en="Emergencies">
                                     Emergências
                                 </h3>
 
-                                <p class="text-sm leading-relaxed text-white/85">
+                                <p class="text-sm leading-relaxed text-white/85"
+                                    data-pt="Em situações de emergência, o contato da Polícia Militar é:"
+                                    data-en="In emergency situations, the Military Police can be contacted at:">
                                     Em situações de emergência, o contato da Polícia Militar é:
                                 </p>
                             </div>
@@ -297,11 +372,15 @@
 
                     <section class="mb-16 bg-[#E2E4E3] p-9">
 
-                        <h2 class="mb-5 text-2xl font-bold text-[#343A3C]">
+                        <h2 class="mb-5 text-2xl font-bold text-[#343A3C]"
+                            data-pt="Conhecer os direitos também é uma forma de proteção"
+                            data-en="Knowing Your Rights Is Also a Form of Protection">
                             Conhecer os direitos também é uma forma de proteção
                         </h2>
 
-                        <p class="leading-relaxed text-[#50585A]">
+                        <p class="leading-relaxed text-[#50585A]"
+                            data-pt="A existência de leis não elimina automaticamente as desigualdades. É necessário garantir que os direitos sejam conhecidos, que os serviços funcionem e que as políticas públicas alcancem mulheres de diferentes realidades. A proteção e a igualdade dependem não apenas da criação de medidas, mas também de sua aplicação e de seu acesso por toda a população."
+                            data-en="The existence of laws does not automatically eliminate inequalities. It is necessary to ensure that people know their rights, that services function properly and that public policies reach women from different backgrounds. Protection and equality depend not only on creating measures, but also on their implementation and accessibility to the entire population.">
                             A existência de leis não elimina automaticamente as desigualdades. É necessário garantir
                             que os direitos sejam conhecidos, que os serviços funcionem e que as políticas públicas
                             alcancem mulheres de diferentes realidades. A proteção e a igualdade dependem não apenas
@@ -314,7 +393,8 @@
 
                     <section class="border-t border-[#C8CECE] pt-10">
 
-                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]">
+                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]"
+                            data-pt="Referências" data-en="References">
                             Referências
                         </h2>
 
@@ -326,7 +406,7 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="break-all font-medium text-[#278D8D] underline hover:text-[#285F62]">
-                                    Acessar referência
+                                    <span data-pt="Acessar referência" data-en="Access reference">Acessar referência</span>
                                 </a>
                             </li>
 
@@ -336,7 +416,7 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="break-all font-medium text-[#278D8D] underline hover:text-[#285F62]">
-                                    Acessar referência
+                                    <span data-pt="Acessar referência" data-en="Access reference">Acessar referência</span>
                                 </a>
                             </li>
 
@@ -356,7 +436,8 @@
                 <footer class="flex justify-center border-t border-[#C8CECE] bg-[#E2E4E3] px-8 py-5">
 
                     <a href="#inicio"
-                        class="rounded-md border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]">
+                        class="rounded-md border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]"
+                        data-pt="Voltar para o topo" data-en="Back to top">
                         Voltar para o topo
                     </a>
 
@@ -367,6 +448,8 @@
         </div>
 
     </main>
+
+    <script src="../js/idioma.js"></script>
 
 </body>
 

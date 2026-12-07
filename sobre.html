@@ -8,26 +8,40 @@
 
     <link href="./output.css" rel="stylesheet">
 
-    <title>Ciência Delas | Sobre</title>
+    <title>Ciência & Caliban | Sobre</title>
 </head>
 
 <body class="m-0 bg-[#F1F1EF]">
 
     <!-- cabeçalho principal -->
 
-    <header
+    <header id="cabecalho"
         class="fixed top-0 left-0 z-50 w-full border-b border-[#C8CECE] bg-[#F1F1EF] px-8 py-5 text-[#34383A]">
 
         <nav class="flex items-center justify-between">
 
-            <a href="./index.html" class="text-lg font-semibold tracking-wide">
-                CIÊNCIA DELAS
-            </a>
+            <div class="flex items-center gap-3">
+
+                <a href="./index.html" class="flex items-center">
+                    <img src="./img/logo.png"
+                        alt="Logo do Instituto Olivia Caliban"
+                        class="h-14 w-14 object-contain">
+                </a>
+
+                <button id="btn-idioma"
+                    class="flex h-14 w-14 items-center justify-center rounded-md bg-[#A9D9D8] text-lg font-bold text-[#343A3C] transition-colors duration-300 hover:bg-[#278D8D]">
+                    EN
+                </button>
+
+            </div>
 
             <div class="flex items-center gap-8 text-sm">
-                <a href="./index.html">Início</a>
-                <a href="./sobre.html">Sobre</a>
-                <a href="./quem-somos.html">Quem Somos</a>
+                <a href="./index.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Início" data-en="Home">Início</a>
+                <a href="./sobre.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Sobre" data-en="About">Sobre</a>
+                <a href="./quem-somos.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Quem Somos" data-en="Our Team">Quem Somos</a>
             </div>
 
         </nav>
@@ -49,17 +63,20 @@
                     aria-label="Navegação das partes">
 
                     <a href="./index.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Trajetórias" data-en="Journeys">
                         Trajetórias
                     </a>
 
                     <a href="./parte-2.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Presença" data-en="Presence">
                         Presença
                     </a>
 
                     <a href="./parte-3.html"
-                        class="px-3 py-5 whitespace-nowrap">
+                        class="px-3 py-5 whitespace-nowrap"
+                        data-pt="Pesquisa" data-en="Research">
                         Pesquisa
                     </a>
 
@@ -80,48 +97,68 @@
 
                         <div class="max-w-4xl">
 
-                            <p class="text-sm font-semibold uppercase tracking-widest text-[#278D8D]">
-                                Conheça o projeto
+                            <p class="text-sm font-semibold uppercase tracking-widest text-[#278D8D]"
+                                data-pt="Conheça a gente" data-en="Get to Know Us">
+                                Conheça a gente
                             </p>
 
-                            <h1 class="mt-3 text-3xl font-semibold text-[#343A3C] md:text-5xl">
-                                Sobre o Ciência Delas
+                            <h1 class="mt-3 text-3xl font-semibold text-[#343A3C] md:text-5xl"
+                                data-pt="Sobre o Ciência & Caliban"
+                                data-en="About Science & Caliban">
+                                Sobre o Ciência & Caliban
                             </h1>
 
                             <p class="mt-10 text-base leading-relaxed text-[#50585A] md:text-lg">
-                                O Ciência Delas foi criado como parte de um Projeto Integrador
-                                do Instituto Federal de São Paulo (IFSP), Campus Caraguatatuba,
-                                com o objetivo de ampliar o conhecimento sobre a participação
-                                das mulheres na ciência e dar visibilidade às suas contribuições
-                                ao longo da história.
+
+                                <span
+                                    data-pt="O Ciência & Caliban foi criado como parte de um Projeto Integrador do Instituto Federal de São Paulo (IFSP), Campus Caraguatatuba, pelo instituto fictício, Instituto Olivia Caliban, com o objetivo de ampliar o conhecimento sobre a participação das mulheres na ciência e dar visibilidade às suas contribuições ao longo da história."
+                                    data-en="Science & Caliban was created as part of an Integrative Project at the Federal Institute of São Paulo (IFSP), Caraguatatuba Campus, by the fictional institution, Instituto Olivia Caliban. Its purpose is to expand knowledge about women's participation in science and highlight their contributions throughout history.">
+                                    O Ciência & Caliban foi criado como parte de um Projeto Integrador
+                                    do Instituto Federal de São Paulo (IFSP), Campus Caraguatatuba, pelo instituto fictício,
+                                    Instituto Olivia Caliban,
+                                    com o objetivo de ampliar o conhecimento sobre a participação
+                                    das mulheres na ciência e dar visibilidade às suas contribuições
+                                    ao longo da história.
+                                </span>
+
                                 <br>
                                 <br>
                                 <br>
 
-                                Durante muito tempo, as mulheres tiveram seu acesso à educação
-                                e à produção científica limitado por uma sociedade que não
-                                reconhecia sua capacidade de ocupar esses espaços. Mesmo diante
-                                das dificuldades, muitas persistiram, realizaram descobertas
-                                importantes e contribuíram para o desenvolvimento de diferentes
-                                áreas do conhecimento. Ainda assim, diversas cientistas tiveram
-                                seus trabalhos ignorados, pouco valorizados ou reconhecidos
-                                somente muito tempo depois. Essa realidade mostra que a história
-                                da ciência não é feita apenas de descobertas, mas também de
-                                mulheres que precisaram lutar por oportunidades, reconhecimento
-                                e espaço.
+                                <span
+                                    data-pt="Durante muito tempo, as mulheres tiveram seu acesso à educação e à produção científica limitado por uma sociedade que não reconhecia sua capacidade de ocupar esses espaços. Mesmo diante das dificuldades, muitas persistiram, realizaram descobertas importantes e contribuíram para o desenvolvimento de diferentes áreas do conhecimento. Ainda assim, diversas cientistas tiveram seus trabalhos ignorados, pouco valorizados ou reconhecidos somente muito tempo depois. Essa realidade mostra que a história da ciência não é feita apenas de descobertas, mas também de mulheres que precisaram lutar por oportunidades, reconhecimento e espaço."
+                                    data-en="For a long time, women's access to education and scientific research was limited by a society that did not recognize their ability to occupy these spaces. Despite the difficulties, many persevered, made important discoveries and contributed to the development of different fields of knowledge. Even so, many women scientists had their work ignored, undervalued or only recognized much later. This reality shows that the history of science is not made up of discoveries alone, but also of women who had to fight for opportunities, recognition and a place in their fields.">
+                                    Durante muito tempo, as mulheres tiveram seu acesso à educação
+                                    e à produção científica limitado por uma sociedade que não
+                                    reconhecia sua capacidade de ocupar esses espaços. Mesmo diante
+                                    das dificuldades, muitas persistiram, realizaram descobertas
+                                    importantes e contribuíram para o desenvolvimento de diferentes
+                                    áreas do conhecimento. Ainda assim, diversas cientistas tiveram
+                                    seus trabalhos ignorados, pouco valorizados ou reconhecidos
+                                    somente muito tempo depois. Essa realidade mostra que a história
+                                    da ciência não é feita apenas de descobertas, mas também de
+                                    mulheres que precisaram lutar por oportunidades, reconhecimento
+                                    e espaço.
+                                </span>
+
                                 <br>
                                 <br>
                                 <br>
 
-                                Apesar dos avanços, a busca por igualdade e valorização continua.
-                                Por isso, conhecer essas histórias é importante não apenas para
-                                reconhecer o que foi feito no passado, mas também para compreender
-                                os desafios que ainda existem e incentivar novas gerações.
-                                É justamente essa a proposta do Ciência Delas: apresentar mulheres
-                                que marcaram a ciência, suas conquistas, suas trajetórias e os
-                                obstáculos que enfrentaram. O nome representa a ideia de que a
-                                ciência também pertence a elas e que suas histórias merecem ser
-                                conhecidas, lembradas e valorizadas.
+                                <span
+                                    data-pt="Apesar dos avanços, a busca por igualdade e valorização continua. Por isso, conhecer essas histórias é importante não apenas para reconhecer o que foi feito no passado, mas também para compreender os desafios que ainda existem e incentivar novas gerações. É justamente essa a proposta do Ciência & Caliban: apresentar mulheres que marcaram a ciência, suas conquistas, suas trajetórias e os obstáculos que enfrentaram. O nome representa a ideia de que a ciência também pertence a elas e que suas histórias merecem ser conhecidas, lembradas e valorizadas."
+                                    data-en="Despite the progress made, the pursuit of equality and recognition continues. Learning about these stories is important not only to acknowledge past achievements, but also to understand the challenges that remain and inspire new generations. This is precisely the purpose of Science & Caliban: to introduce women who have made their mark on science, their achievements, their journeys and the obstacles they faced. The name represents the idea that science belongs to women too, and that their stories deserve to be known, remembered and valued.">
+                                    Apesar dos avanços, a busca por igualdade e valorização continua.
+                                    Por isso, conhecer essas histórias é importante não apenas para
+                                    reconhecer o que foi feito no passado, mas também para compreender
+                                    os desafios que ainda existem e incentivar novas gerações.
+                                    É justamente essa a proposta do Ciência & Caliban: apresentar mulheres
+                                    que marcaram a ciência, suas conquistas, suas trajetórias e os
+                                    obstáculos que enfrentaram. O nome representa a ideia de que a
+                                    ciência também pertence a elas e que suas histórias merecem ser
+                                    conhecidas, lembradas e valorizadas.
+                                </span>
+
                             </p>
 
                         </div>
@@ -136,7 +173,8 @@
                 <footer class="flex justify-center border-t border-[#C8CECE] bg-[#E2E4E3] px-8 py-5">
 
                     <a href="#inicio"
-                        class="border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]">
+                        class="border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]"
+                        data-pt="Voltar para o topo" data-en="Back to top">
 
                         Voltar para o topo
 
@@ -149,6 +187,8 @@
         </div>
 
     </main>
+
+    <script src="./js/idioma.js"></script>
 
 </body>
 

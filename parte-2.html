@@ -8,26 +8,38 @@
 
     <link href="./output.css" rel="stylesheet">
 
-    <title>Ciência Delas | Parte 2</title>
+    <title>Ciência & Caliban | Parte 2</title>
 </head>
 
 <body class="m-0 bg-[#F1F1EF]">
 
-    <!-- cabeçalho principal -->
+    <!-- cabeçalho -->
 
-    <header
-        class="fixed top-0 left-0 z-50 w-full border-b border-[#C8CECE] bg-[#F1F1EF] px-8 py-5 text-[#34383A] transition-colors duration-300">
+    <header id="cabecalho"
+        class="fixed top-0 left-0 z-50 w-full border-b border-[#C8CECE] bg-[#F1F1EF] px-8 py-5 text-[#34383A]">
 
         <nav class="flex items-center justify-between">
 
-            <a href="./index.html" class="text-lg font-semibold tracking-wide">
-                Projeto Integrador
-            </a>
+            <div class="flex items-center gap-3">
+
+                <a href="./index.html" class="flex items-center">
+                    <img src="./img/logo.png" alt="Logo do Instituto Olivia Caliban" class="h-14 w-14 object-contain">
+                </a>
+
+                <button id="btn-idioma"
+                    class="flex h-14 w-14 items-center justify-center rounded-md bg-[#A9D9D8] text-lg font-bold text-[#343A3C] transition-colors duration-300 hover:bg-[#278D8D]">
+                    EN
+                </button>
+
+            </div>
 
             <div class="flex items-center gap-8 text-sm">
-                <a href="./index.html">Início</a>
-                <a href="./sobre.html">Sobre</a>
-                <a href="./quem-somos.html">Quem Somos</a>
+                <a href="./index.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Início" data-en="Home">Início</a>
+                <a href="./sobre.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Sobre" data-en="About">Sobre</a>
+                <a href="./quem-somos.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Quem Somos" data-en="Our Team">Quem Somos</a>
             </div>
 
         </nav>
@@ -45,21 +57,21 @@
 
             <aside class="relative h-full border-r border-[#C8CECE] bg-[#E2E4E3] pt-20">
 
-                 <nav class="sticky top-20 flex flex-col text-sm font-semibold tracking-wide text-[#285F62]"
+                <nav class="sticky top-20 flex flex-col text-sm font-semibold tracking-wide text-[#285F62]"
                     aria-label="Navegação das partes">
 
-                    <a href="./index.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                    <a href="./index.html" class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Trajetórias" data-en="Journeys">
                         Trajetórias
                     </a>
 
-                    <a href="./parte-2.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                    <a href="./parte-2.html" class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Presença" data-en="Presence">
                         Presença
                     </a>
 
-                    <a href="./parte-3.html"
-                        class="px-3 py-5 whitespace-nowrap">
+                    <a href="./parte-3.html" class="px-3 py-5 whitespace-nowrap"
+                        data-pt="Pesquisa" data-en="Research">
                         Pesquisa
                     </a>
 
@@ -80,15 +92,20 @@
 
                         <div class="mb-20 max-w-4xl">
 
-                            <p class="text-sm font-semibold uppercase tracking-widest text-[#278D8D]">
+                            <p class="text-sm font-semibold uppercase tracking-widest text-[#278D8D]"
+                                data-pt="Presença feminina" data-en="Women's Presence">
                                 Presença feminina
                             </p>
 
-                            <h1 class="mt-3 text-3xl font-semibold text-[#343A3C] md:text-5xl">
+                            <h1 class="mt-3 text-3xl font-semibold text-[#343A3C] md:text-5xl"
+                                data-pt="Mulheres, espaços e conquistas"
+                                data-en="Women, Spaces and Achievements">
                                 Mulheres, espaços e conquistas
                             </h1>
 
-                            <p class="mt-10 text-base leading-relaxed text-[#50585A] md:text-lg">
+                            <p class="mt-10 text-base leading-relaxed text-[#50585A] md:text-lg"
+                                data-pt="A presença feminina transforma espaços, rompe barreiras e amplia possibilidades. Do exercício da liderança à atuação em ambientes historicamente ocupados por homens, as mulheres constroem trajetórias que desafiam limites e questionam desigualdades. Nesta parte, exploramos essas conquistas, os obstáculos que ainda persistem e histórias que merecem ser conhecidas."
+                                data-en="Women's presence transforms spaces, breaks barriers and expands possibilities. From leadership roles to working in environments historically occupied by men, women build paths that challenge limits and question inequalities. In this section, we explore these achievements, the obstacles that still remain and stories that deserve to be known.">
                                 A presença feminina transforma espaços, rompe barreiras e amplia
                                 possibilidades. Do exercício da liderança à atuação em ambientes
                                 historicamente ocupados por homens, as mulheres constroem trajetórias
@@ -108,12 +125,12 @@
 
                             <a href="./paginas/amazonia.html" class="col-span-3 block">
 
-                                <img
-                                    src="./img/lideranca.jpg"
-                                    alt="Mulheres na liderança no cenário amazonense"
+                                <img src="./img/lideranca.jpg" alt="Mulheres na liderança no cenário amazonense"
                                     class="h-64 w-full border border-[#C8CECE] border-t-4 border-t-[#278D8D] object-cover">
 
-                                <h2 class="mt-5 text-2xl font-semibold text-[#343A3C]">
+                                <h2 class="mt-5 text-2xl font-semibold text-[#343A3C]"
+                                    data-pt="Mulheres na liderança: o cenário amazonense"
+                                    data-en="Women in Leadership: The Amazonian Context">
                                     Mulheres na liderança: o cenário amazonense
                                 </h2>
 
@@ -124,12 +141,12 @@
 
                             <a href="./paginas/forcas.html" class="col-span-3 block">
 
-                                <img
-                                    src="./img/forcas.jpg"
-                                    alt="Mulheres nas Forças Armadas"
+                                <img src="./img/forcas.jpg" alt="Mulheres nas Forças Armadas"
                                     class="h-64 w-full border border-[#C8CECE] border-t-4 border-t-[#278D8D] object-cover">
 
-                                <h2 class="mt-5 text-2xl font-semibold text-[#343A3C]">
+                                <h2 class="mt-5 text-2xl font-semibold text-[#343A3C]"
+                                    data-pt="Mulheres nas Forças Armadas"
+                                    data-en="Women in the Armed Forces">
                                     Mulheres nas Forças Armadas
                                 </h2>
 
@@ -146,12 +163,12 @@
 
                             <a href="./paginas/termos.html" class="col-span-2 block">
 
-                                <img
-                                    src="./img/termos.jpg"
-                                    alt="Imagem explicativa sobre termos e conceitos"
+                                <img src="./img/termos.jpg" alt="Imagem explicativa sobre termos e conceitos"
                                     class="h-64 w-full border border-[#C8CECE] border-t-4 border-t-[#278D8D] object-cover">
 
-                                <h2 class="mt-5 text-2xl font-semibold text-[#343A3C]">
+                                <h2 class="mt-5 text-2xl font-semibold text-[#343A3C]"
+                                    data-pt='"Teto de Vidro e outros termos"'
+                                    data-en='"Glass Ceiling and Other Terms"'>
                                     "Teto de Vidro e outros termos"
                                 </h2>
 
@@ -162,12 +179,12 @@
 
                             <a href="./paginas/tatiana.html" class="col-span-1 block">
 
-                                <img
-                                    src="./img/tatiana.jpg"
-                                    alt="Tatiana Coelho"
+                                <img src="./img/tatiana.jpg" alt="Tatiana Coelho"
                                     class="h-64 w-full border border-[#C8CECE] border-t-4 border-t-[#278D8D] object-cover">
 
-                                <h2 class="mt-5 text-2xl font-semibold text-[#343A3C]">
+                                <h2 class="mt-5 text-2xl font-semibold text-[#343A3C]"
+                                    data-pt="A trajetória de Tatiana Coelho"
+                                    data-en="Tatiana Coelho's Journey">
                                     A trajetória de Tatiana Coelho
                                 </h2>
 
@@ -185,7 +202,8 @@
                 <footer class="flex justify-center border-t border-[#C8CECE] bg-[#E2E4E3] px-8 py-5">
 
                     <a href="#inicio"
-                        class="border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]">
+                        class="border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]"
+                        data-pt="Voltar para o topo" data-en="Back to top">
 
                         Voltar para o topo
 
@@ -198,6 +216,8 @@
         </div>
 
     </main>
+
+    <script src="./js/idioma.js"></script>
 
 </body>
 

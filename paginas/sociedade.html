@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -7,7 +8,7 @@
 
     <link href="../output.css" rel="stylesheet">
 
-    <title>Ciência Delas | Mulheres na Sociedade Contemporânea</title>
+    <title>Ciência & Caliban | Mulheres na Sociedade Contemporânea</title>
 </head>
 
 <body class="m-0 bg-[#F1F1EF] text-[#343A3C]">
@@ -19,20 +20,33 @@
 
         <nav class="flex items-center justify-between">
 
-            <a href="../index.html" class="text-lg font-semibold tracking-wide">
-                Projeto Integrador
-            </a>
+            <div class="flex items-center gap-3">
+
+                <a href="../index.html" class="flex items-center">
+                    <img src="../img/logo.png"
+                        alt="Logo do Instituto Olivia Caliban"
+                        class="h-14 w-14 object-contain">
+                </a>
+
+                <button id="btn-idioma"
+                    class="flex h-14 w-14 items-center justify-center rounded-md bg-[#A9D9D8] text-lg font-bold text-[#343A3C] transition-colors duration-300 hover:bg-[#278D8D]">
+                    EN
+                </button>
+
+            </div>
 
             <div class="flex items-center gap-8 text-sm">
-                <a href="../index.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Início</a>
-                <a href="../sobre.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Sobre</a>
-                <a href="../quem-somos.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Quem Somos</a>
+                <a href="../index.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Início" data-en="Home">Início</a>
+                <a href="../sobre.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Sobre" data-en="About">Sobre</a>
+                <a href="../quem-somos.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Quem Somos" data-en="Our Team">Quem Somos</a>
             </div>
 
         </nav>
 
     </header>
-
 
     <main>
 
@@ -47,25 +61,27 @@
                 <nav class="sticky top-20 flex flex-col text-sm font-semibold tracking-wide text-[#285F62]"
                     aria-label="Navegação das partes">
 
-                    <a href="./index.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                    <a href="../index.html"
+                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Trajetórias" data-en="Journeys">
                         Trajetórias
                     </a>
 
-                    <a href="./parte-2.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                    <a href="../parte-2.html"
+                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Presença" data-en="Presence">
                         Presença
                     </a>
 
-                    <a href="./parte-3.html"
-                        class="px-3 py-5 whitespace-nowrap">
+                    <a href="../parte-3.html"
+                        class="px-3 py-5 whitespace-nowrap"
+                        data-pt="Pesquisa" data-en="Research">
                         Pesquisa
                     </a>
 
                 </nav>
 
             </aside>
-
 
             <!-- conteúdo das páginas -->
 
@@ -79,11 +95,14 @@
 
                     <section class="mb-14">
 
-                        <p class="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-[#278D8D]">
+                        <p class="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-[#278D8D]"
+                            data-pt="Ciências" data-en="Science">
                             Ciências
                         </p>
 
-                        <h1 class="mb-8 text-4xl font-bold leading-tight text-[#343A3C]">
+                        <h1 class="mb-8 text-4xl font-bold leading-tight text-[#343A3C]"
+                            data-pt="Mulheres na ciência na atualidade: avanços e desafios"
+                            data-en="Women in Science Today: Progress and Challenges">
                             Mulheres na ciência na atualidade: avanços e desafios
                         </h1>
 
@@ -94,7 +113,9 @@
                                 alt="Duas pesquisadoras trabalhando em um laboratório"
                                 class="h-420px w-full border border-[#C8CECE] object-cover">
 
-                            <figcaption class="mt-3 text-sm italic text-[#50585A]">
+                            <figcaption class="mt-3 text-sm italic text-[#50585A]"
+                                data-pt="Ciência na atualidade"
+                                data-en="Science Today">
                                 Ciência na atualidade
                             </figcaption>
 
@@ -106,7 +127,9 @@
 
                     <section class="mb-14">
 
-                        <p class="text-lg leading-relaxed text-[#50585A]">
+                        <p class="text-lg leading-relaxed text-[#50585A]"
+                            data-pt="A presença feminina na ciência cresceu ao longo das últimas décadas. Mulheres participam de pesquisas em praticamente todas as áreas, lideram laboratórios e ocupam posições importantes em universidades e instituições. Ainda assim, a igualdade não foi alcançada em todas as etapas da carreira."
+                            data-en="Women's presence in science has grown over the past decades. Women participate in research in nearly every field, lead laboratories and hold important positions at universities and institutions. Even so, equality has not been achieved at every stage of their careers.">
                             A presença feminina na ciência cresceu ao longo das últimas décadas. Mulheres participam
                             de pesquisas em praticamente todas as áreas, lideram laboratórios e ocupam posições
                             importantes em universidades e instituições. Ainda assim, a igualdade não foi alcançada
@@ -119,13 +142,17 @@
 
                     <section class="mb-14">
 
-                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]">
+                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]"
+                            data-pt="A participação feminina no cenário mundial"
+                            data-en="Women's Participation in the Global Context">
                             A participação feminina no cenário mundial
                         </h2>
 
                         <div class="grid grid-cols-[1fr_220px] items-center gap-8 border border-[#C8CECE] bg-[#E5E6E4] p-8">
 
-                            <p class="leading-relaxed text-[#50585A]">
+                            <p class="leading-relaxed text-[#50585A]"
+                                data-pt="Segundo a UNESCO, mulheres representavam aproximadamente 33,3% dos pesquisadores no mundo em dados referentes ao período de 2015 a 2018, reunidos a partir de 107 países. Trata-se de uma referência internacional histórica, não de uma contagem mundial atualizada para 2026."
+                                data-en="According to UNESCO, women represented approximately 33.3% of researchers worldwide in data from 2015 to 2018, collected from 107 countries. This is a historical international reference, not a worldwide count updated for 2026.">
                                 Segundo a UNESCO, mulheres representavam aproximadamente 33,3% dos pesquisadores
                                 no mundo em dados referentes ao período de 2015 a 2018, reunidos a partir de
                                 107 países. Trata-se de uma referência internacional histórica, não de uma
@@ -138,11 +165,15 @@
                                     33,3%
                                 </p>
 
-                                <p class="mt-2 text-sm text-[#50585A]">
+                                <p class="mt-2 text-sm text-[#50585A]"
+                                    data-pt="dos pesquisadores no mundo"
+                                    data-en="of researchers worldwide">
                                     dos pesquisadores no mundo
                                 </p>
 
-                                <p class="mt-2 text-xs text-[#50585A]">
+                                <p class="mt-2 text-xs text-[#50585A]"
+                                    data-pt="Dados de 2015 a 2018"
+                                    data-en="Data from 2015 to 2018">
                                     Dados de 2015 a 2018
                                 </p>
 
@@ -156,11 +187,15 @@
 
                     <section class="mb-14">
 
-                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]">
+                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]"
+                            data-pt="A presença das mulheres na ciência brasileira"
+                            data-en="Women's Presence in Brazilian Science">
                             A presença das mulheres na ciência brasileira
                         </h2>
 
-                        <p class="mb-8 leading-relaxed text-[#50585A]">
+                        <p class="mb-8 leading-relaxed text-[#50585A]"
+                            data-pt="No Brasil, dados do CNPq referentes a 2024, apresentados no Relatório Anual Socioeconômico da Mulher de 2026, mostram participação feminina de 51,3% no total de bolsas-ano. A presença das mulheres varia conforme a modalidade de bolsa:"
+                            data-en="In Brazil, CNPq data from 2024, presented in the 2026 Annual Socioeconomic Report on Women, show that women accounted for 51.3% of all annual scholarships. Women's participation varies according to the type of scholarship:">
                             No Brasil, dados do CNPq referentes a 2024, apresentados no Relatório Anual
                             Socioeconômico da Mulher de 2026, mostram participação feminina de 51,3% no
                             total de bolsas-ano. A presença das mulheres varia conforme a modalidade
@@ -170,7 +205,9 @@
                         <div class="grid grid-cols-2 gap-5">
 
                             <article class="border border-[#C8CECE] bg-[#E5E6E4] p-6">
-                                <p class="mb-2 text-sm text-[#50585A]">
+                                <p class="mb-2 text-sm text-[#50585A]"
+                                    data-pt="Iniciação científica"
+                                    data-en="Undergraduate Research">
                                     Iniciação científica
                                 </p>
 
@@ -180,7 +217,8 @@
                             </article>
 
                             <article class="border border-[#C8CECE] bg-[#E5E6E4] p-6">
-                                <p class="mb-2 text-sm text-[#50585A]">
+                                <p class="mb-2 text-sm text-[#50585A]"
+                                    data-pt="Mestrado" data-en="Master's Degree">
                                     Mestrado
                                 </p>
 
@@ -190,7 +228,8 @@
                             </article>
 
                             <article class="border border-[#C8CECE] bg-[#E5E6E4] p-6">
-                                <p class="mb-2 text-sm text-[#50585A]">
+                                <p class="mb-2 text-sm text-[#50585A]"
+                                    data-pt="Doutorado" data-en="Doctoral Degree">
                                     Doutorado
                                 </p>
 
@@ -200,7 +239,8 @@
                             </article>
 
                             <article class="border border-[#C8CECE] bg-[#E5E6E4] p-6">
-                                <p class="mb-2 text-sm text-[#50585A]">
+                                <p class="mb-2 text-sm text-[#50585A]"
+                                    data-pt="Pós-doutorado" data-en="Postdoctoral Research">
                                     Pós-doutorado
                                 </p>
 
@@ -211,7 +251,9 @@
 
                             <article class="col-span-2 border border-[#C8CECE] bg-[#E5E6E4] p-6">
 
-                                <p class="mb-2 text-sm text-[#50585A]">
+                                <p class="mb-2 text-sm text-[#50585A]"
+                                    data-pt="Bolsas de produtividade em pesquisa"
+                                    data-en="Research Productivity Fellowships">
                                     Bolsas de produtividade em pesquisa
                                 </p>
 
@@ -223,7 +265,9 @@
 
                         </div>
 
-                        <p class="mt-4 text-xs text-[#50585A]">
+                        <p class="mt-4 text-xs text-[#50585A]"
+                            data-pt="Fonte: CNPq, dados referentes a 2024, apresentados no RASEAM 2026."
+                            data-en="Source: CNPq, data from 2024, presented in RASEAM 2026.">
                             Fonte: CNPq, dados referentes a 2024, apresentados no RASEAM 2026.
                         </p>
 
@@ -233,11 +277,15 @@
 
                     <section class="mb-14 bg-[#E2E4E3] p-9">
 
-                        <h2 class="mb-5 text-2xl font-bold text-[#343A3C]">
+                        <h2 class="mb-5 text-2xl font-bold text-[#343A3C]"
+                            data-pt="O que esses números revelam?"
+                            data-en="What Do These Numbers Reveal?">
                             O que esses números revelam?
                         </h2>
 
-                        <p class="leading-relaxed text-[#50585A]">
+                        <p class="leading-relaxed text-[#50585A]"
+                            data-pt="Os dados sugerem que a participação feminina é expressiva em várias etapas de formação, mas diminui em uma modalidade associada a trajetórias científicas consolidadas. Isso reforça a importância de observar não apenas o ingresso, mas também as condições de permanência, progressão e reconhecimento."
+                            data-en="The data suggest that women's participation is significant at several stages of academic training, but decreases in a category associated with established scientific careers. This reinforces the importance of looking not only at entry into the field, but also at the conditions for retention, career progression and recognition.">
                             Os dados sugerem que a participação feminina é expressiva em várias etapas de formação,
                             mas diminui em uma modalidade associada a trajetórias científicas consolidadas. Isso
                             reforça a importância de observar não apenas o ingresso, mas também as condições de
@@ -250,16 +298,22 @@
 
                     <section class="mb-16">
 
-                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]">
+                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]"
+                            data-pt="Desafios que ainda precisam ser enfrentados"
+                            data-en="Challenges That Still Need to Be Addressed">
                             Desafios que ainda precisam ser enfrentados
                         </h2>
 
-                        <p class="mb-6 leading-relaxed text-[#50585A]">
+                        <p class="mb-6 leading-relaxed text-[#50585A]"
+                            data-pt="Entre os obstáculos estão estereótipos de gênero, falta de representatividade, desigualdade de oportunidades e distribuição desigual das responsabilidades familiares."
+                            data-en="Obstacles include gender stereotypes, lack of representation, unequal opportunities and the unequal distribution of family responsibilities.">
                             Entre os obstáculos estão estereótipos de gênero, falta de representatividade,
                             desigualdade de oportunidades e distribuição desigual das responsabilidades familiares.
                         </p>
 
-                        <p class="leading-relaxed text-[#50585A]">
+                        <p class="leading-relaxed text-[#50585A]"
+                            data-pt="Ampliar a participação feminina exige educação, financiamento, combate à discriminação e valorização das pesquisadoras. Também é fundamental garantir condições para que mulheres possam desenvolver suas carreiras, ocupar posições de liderança e receber reconhecimento por suas contribuições científicas."
+                            data-en="Expanding women's participation requires education, funding, action against discrimination and recognition of women researchers. It is also essential to ensure that women have the conditions to develop their careers, hold leadership positions and receive recognition for their scientific contributions.">
                             Ampliar a participação feminina exige educação, financiamento, combate à discriminação
                             e valorização das pesquisadoras. Também é fundamental garantir condições para que
                             mulheres possam desenvolver suas carreiras, ocupar posições de liderança e receber
@@ -272,7 +326,8 @@
 
                     <section class="border-t border-[#C8CECE] pt-10">
 
-                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]">
+                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]"
+                            data-pt="Referências" data-en="References">
                             Referências
                         </h2>
 
@@ -284,7 +339,7 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="break-all font-medium text-[#278D8D] underline hover:text-[#285F62]">
-                                    Acessar referência
+                                    <span data-pt="Acessar referência" data-en="Access reference">Acessar referência</span>
                                 </a>
                             </li>
 
@@ -294,7 +349,7 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="break-all font-medium text-[#278D8D] underline hover:text-[#285F62]">
-                                    Acessar referência
+                                    <span data-pt="Acessar referência" data-en="Access reference">Acessar referência</span>
                                 </a>
                             </li>
 
@@ -304,7 +359,7 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="break-all font-medium text-[#278D8D] underline hover:text-[#285F62]">
-                                    Acessar referência
+                                    <span data-pt="Acessar referência" data-en="Access reference">Acessar referência</span>
                                 </a>
                             </li>
 
@@ -314,13 +369,13 @@
 
                 </section>
 
-
                 <!-- voltar para o topo -->
 
                 <footer class="flex justify-center border-t border-[#C8CECE] bg-[#E2E4E3] px-8 py-5">
 
                     <a href="#inicio"
-                        class="rounded-md border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]">
+                        class="rounded-md border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]"
+                        data-pt="Voltar para o topo" data-en="Back to top">
                         Voltar para o topo
                     </a>
 
@@ -331,6 +386,8 @@
         </div>
 
     </main>
+
+    <script src="../js/idioma.js"></script>
 
 </body>
 

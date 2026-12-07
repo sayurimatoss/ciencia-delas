@@ -8,7 +8,7 @@
 
     <link href="../output.css" rel="stylesheet">
 
-    <title>Ciência Delas | Mulheres nas Forças Armadas</title>
+    <title>Ciência & Caliban | Mulheres nas Forças Armadas</title>
 </head>
 
 <body class="m-0 bg-[#F1F1EF] text-[#343A3C]">
@@ -20,14 +20,28 @@
 
         <nav class="flex items-center justify-between">
 
-            <a href="../index.html" class="text-lg font-semibold tracking-wide">
-                Projeto Integrador
-            </a>
+            <div class="flex items-center gap-3">
+
+                <a href="../index.html" class="flex items-center">
+                    <img src="../img/logo.png"
+                        alt="Logo do Instituto Olivia Caliban"
+                        class="h-14 w-14 object-contain">
+                </a>
+
+                <button id="btn-idioma"
+                    class="flex h-14 w-14 items-center justify-center rounded-md bg-[#A9D9D8] text-lg font-bold text-[#343A3C] transition-colors duration-300 hover:bg-[#278D8D]">
+                    EN
+                </button>
+
+            </div>
 
             <div class="flex items-center gap-8 text-sm">
-                <a href="../index.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Início</a>
-                <a href="../sobre.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Sobre</a>
-                <a href="../quem-somos.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Quem Somos</a>
+                <a href="../index.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Início" data-en="Home">Início</a>
+                <a href="../sobre.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Sobre" data-en="About">Sobre</a>
+                <a href="../quem-somos.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Quem Somos" data-en="Our Team">Quem Somos</a>
             </div>
 
         </nav>
@@ -44,21 +58,24 @@
 
             <aside class="relative h-full border-r border-[#C8CECE] bg-[#E2E4E3]">
 
-                 <nav class="sticky top-20 flex flex-col text-sm font-semibold tracking-wide text-[#285F62]"
+                <nav class="sticky top-20 flex flex-col text-sm font-semibold tracking-wide text-[#285F62]"
                     aria-label="Navegação das partes">
 
-                    <a href="./index.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                    <a href="../index.html"
+                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Trajetórias" data-en="Journeys">
                         Trajetórias
                     </a>
 
-                    <a href="./parte-2.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                    <a href="../parte-2.html"
+                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Presença" data-en="Presence">
                         Presença
                     </a>
 
-                    <a href="./parte-3.html"
-                        class="px-3 py-5 whitespace-nowrap">
+                    <a href="../parte-3.html"
+                        class="px-3 py-5 whitespace-nowrap"
+                        data-pt="Pesquisa" data-en="Research">
                         Pesquisa
                     </a>
 
@@ -76,15 +93,20 @@
 
                     <section class="mb-12">
 
-                        <p class="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-[#278D8D]">
+                        <p class="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-[#278D8D]"
+                            data-pt="Geografia" data-en="Geography">
                             Geografia
                         </p>
 
-                        <h1 class="mb-8 text-4xl font-bold leading-tight text-[#343A3C]">
+                        <h1 class="mb-8 text-4xl font-bold leading-tight text-[#343A3C]"
+                            data-pt="Mulheres nas Forças Armadas: a conquista de espaço em uma instituição historicamente masculina"
+                            data-en="Women in the Armed Forces: Gaining Ground in a Historically Male Institution">
                             Mulheres nas Forças Armadas: a conquista de espaço em uma instituição historicamente masculina
                         </h1>
 
-                        <p class="max-w-4xl text-lg leading-relaxed text-[#50585A]">
+                        <p class="max-w-4xl text-lg leading-relaxed text-[#50585A]"
+                            data-pt="Durante muito tempo, as Forças Armadas foram instituições nas quais a presença feminina era limitada. A carreira militar era tradicionalmente associada aos homens, sobretudo em funções operacionais e de combate. Ao longo das últimas décadas, mudanças sociais e institucionais ampliaram as possibilidades de ingresso das mulheres."
+                            data-en="For a long time, the Armed Forces were institutions in which women's presence was limited. Military careers were traditionally associated with men, especially in operational and combat roles. Over the past decades, social and institutional changes have expanded women's opportunities to join.">
                             Durante muito tempo, as Forças Armadas foram instituições nas quais a presença feminina
                             era limitada. A carreira militar era tradicionalmente associada aos homens, sobretudo em
                             funções operacionais e de combate. Ao longo das últimas décadas, mudanças sociais e
@@ -97,7 +119,9 @@
 
                     <section class="mb-10">
 
-                        <p class="text-lg leading-relaxed text-[#50585A]">
+                        <p class="text-lg leading-relaxed text-[#50585A]"
+                            data-pt="No Brasil, a Marinha abriu espaço para mulheres em 1980; a Aeronáutica, em 1982; e o Exército começou a incorporá-las em 1992, inicialmente em áreas específicas. Com o tempo, as oportunidades foram ampliadas para diferentes especialidades e funções."
+                            data-en="In Brazil, the Navy opened its ranks to women in 1980; the Air Force followed in 1982; and the Army began incorporating women in 1992, initially in specific fields. Over time, opportunities expanded to include different specialties and roles.">
                             No Brasil, a Marinha abriu espaço para mulheres em 1980; a Aeronáutica, em 1982; e o
                             Exército começou a incorporá-las em 1992, inicialmente em áreas específicas. Com o tempo,
                             as oportunidades foram ampliadas para diferentes especialidades e funções.
@@ -109,7 +133,9 @@
 
                     <section class="mb-10">
 
-                        <p class="text-lg leading-relaxed text-[#50585A]">
+                        <p class="text-lg leading-relaxed text-[#50585A]"
+                            data-pt="Um marco importante ocorreu em 2012, quando Dalva Mendes se tornou a primeira mulher a alcançar o posto de oficial-general nas Forças Armadas brasileiras, como contra-almirante da Marinha."
+                            data-en="An important milestone occurred in 2012, when Dalva Mendes became the first woman to reach the rank of general officer in the Brazilian Armed Forces, as a rear admiral in the Navy.">
                             Um marco importante ocorreu em 2012, quando Dalva Mendes se tornou a primeira mulher a
                             alcançar o posto de oficial-general nas Forças Armadas brasileiras, como contra-almirante
                             da Marinha.
@@ -121,7 +147,9 @@
 
                     <section class="mb-10">
 
-                        <p class="text-lg leading-relaxed text-[#50585A]">
+                        <p class="text-lg leading-relaxed text-[#50585A]"
+                            data-pt="A participação feminina avançou, mas ainda existem desafios relacionados à distribuição de oportunidades, à representatividade em determinadas especialidades e à chegada aos postos mais elevados. O Relatório de Gestão de 2024 do Ministério da Defesa informou que as mulheres representavam 29% dos oficiais das Forças Armadas naquele levantamento — percentual referente aos oficiais, não ao efetivo total."
+                            data-en="Women's participation has advanced, but challenges remain regarding the distribution of opportunities, representation in certain specialties and access to the highest ranks. The Ministry of Defense's 2024 Management Report stated that women represented 29% of Armed Forces officers in that survey — a percentage referring to officers, not the total military personnel.">
                             A participação feminina avançou, mas ainda existem desafios relacionados à distribuição
                             de oportunidades, à representatividade em determinadas especialidades e à chegada aos
                             postos mais elevados. O Relatório de Gestão de 2024 do Ministério da Defesa informou que
@@ -135,7 +163,9 @@
 
                     <section class="mb-16 bg-[#E2E4E3] p-9">
 
-                        <p class="leading-relaxed text-[#50585A]">
+                        <p class="leading-relaxed text-[#50585A]"
+                            data-pt="A presença feminina nas instituições militares representa uma transformação importante. Ampliar oportunidades, combater estereótipos e garantir condições adequadas de trabalho são passos necessários para que a carreira militar seja acessível a todas as pessoas qualificadas."
+                            data-en="Women's presence in military institutions represents an important transformation. Expanding opportunities, challenging stereotypes and ensuring proper working conditions are necessary steps toward making military careers accessible to all qualified people.">
                             A presença feminina nas instituições militares representa uma transformação importante.
                             Ampliar oportunidades, combater estereótipos e garantir condições adequadas de trabalho
                             são passos necessários para que a carreira militar seja acessível a todas as pessoas
@@ -148,7 +178,8 @@
 
                     <section class="border-t border-[#C8CECE] pt-10">
 
-                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]">
+                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]"
+                            data-pt="Referências" data-en="References">
                             Referências
                         </h2>
 
@@ -160,7 +191,7 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="break-all font-medium text-[#278D8D] underline hover:text-[#285F62]">
-                                    Acessar referência
+                                    <span data-pt="Acessar referência" data-en="Access reference">Acessar referência</span>
                                 </a>
                             </li>
 
@@ -175,7 +206,8 @@
                 <footer class="flex justify-center border-t border-[#C8CECE] bg-[#E2E4E3] px-8 py-5">
 
                     <a href="#inicio"
-                        class="rounded-md border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]">
+                        class="rounded-md border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]"
+                        data-pt="Voltar para o topo" data-en="Back to top">
                         Voltar para o topo
                     </a>
 
@@ -186,6 +218,8 @@
         </div>
 
     </main>
+
+    <script src="../js/idioma.js"></script>
 
 </body>
 

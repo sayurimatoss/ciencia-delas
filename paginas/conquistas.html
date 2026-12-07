@@ -7,7 +7,7 @@
 
     <link href="../output.css" rel="stylesheet">
 
-    <title>Ciência Delas | Grandes Conquistas das Mulheres</title>
+    <title>Ciência & Caliban | Grandes Conquistas das Mulheres</title>
 </head>
 
 <body class="m-0 bg-[#F1F1EF] text-[#343A3C]">
@@ -19,14 +19,25 @@
 
         <nav class="flex items-center justify-between">
 
-            <a href="../index.html" class="text-lg font-semibold tracking-wide">
-                Projeto Integrador
-            </a>
+            <div class="flex items-center gap-3">
+
+                <a href="../index.html" class="flex items-center">
+                    <img src="../img/logo.png"
+                        alt="Logo do Instituto Olivia Caliban"
+                        class="h-14 w-14 object-contain">
+                </a>
+
+                <button id="btn-idioma"
+                    class="flex h-14 w-14 items-center justify-center rounded-md bg-[#A9D9D8] text-lg font-bold text-[#343A3C] transition-colors duration-300 hover:bg-[#278D8D]">
+                    EN
+                </button>
+
+            </div>
 
             <div class="flex items-center gap-8 text-sm">
-                <a href="../index.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Início</a>
-                <a href="../sobre.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Sobre</a>
-                <a href="../quem-somos.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Quem Somos</a>
+                <a href="../index.html" class="transition-colors duration-300 hover:text-[#70BFC0]" data-pt="Início" data-en="Home">Início</a>
+                <a href="../sobre.html" class="transition-colors duration-300 hover:text-[#70BFC0]" data-pt="Sobre" data-en="About">Sobre</a>
+                <a href="../quem-somos.html" class="transition-colors duration-300 hover:text-[#70BFC0]" data-pt="Quem Somos" data-en="Our Team">Quem Somos</a>
             </div>
 
         </nav>
@@ -47,18 +58,24 @@
                 <nav class="sticky top-20 flex flex-col text-sm font-semibold tracking-wide text-[#285F62]"
                     aria-label="Navegação das partes">
 
-                    <a href="./index.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                    <a href="../index.html"
+                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Trajetórias"
+                        data-en="Journeys">
                         Trajetórias
                     </a>
 
-                    <a href="./parte-2.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                    <a href="../parte-2.html"
+                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Presença"
+                        data-en="Presence">
                         Presença
                     </a>
 
-                    <a href="./parte-3.html"
-                        class="px-3 py-5 whitespace-nowrap">
+                    <a href="../parte-3.html"
+                        class="px-3 py-5 whitespace-nowrap"
+                        data-pt="Pesquisa"
+                        data-en="Research">
                         Pesquisa
                     </a>
 
@@ -79,11 +96,15 @@
 
                     <section class="mb-14">
 
-                        <p class="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-[#278D8D]">
+                        <p class="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-[#278D8D]"
+                            data-pt="História"
+                            data-en="History">
                             História
                         </p>
 
-                        <h1 class="mb-8 text-4xl font-bold leading-tight text-[#343A3C]">
+                        <h1 class="mb-8 text-4xl font-bold leading-tight text-[#343A3C]"
+                            data-pt="As grandes conquistas das mulheres na ciência"
+                            data-en="The great achievements of women in science">
                             As grandes conquistas das mulheres na ciência
                         </h1>
 
@@ -93,7 +114,9 @@
 
                     <section class="mb-14">
 
-                        <p class="text-lg leading-relaxed text-[#50585A]">
+                        <p class="text-lg leading-relaxed text-[#50585A]"
+                            data-pt="Da radioatividade à computação e à exploração espacial, mulheres participaram de descobertas e tecnologias que mudaram a sociedade. Suas contribuições ajudam a compreender que o desenvolvimento científico é resultado de colaboração, criatividade e persistência."
+                            data-en="From radioactivity to computing and space exploration, women have contributed to discoveries and technologies that changed society. Their contributions help us understand that scientific development is the result of collaboration, creativity, and perseverance.">
                             Da radioatividade à computação e à exploração espacial, mulheres participaram de
                             descobertas e tecnologias que mudaram a sociedade. Suas contribuições ajudam a
                             compreender que o desenvolvimento científico é resultado de colaboração,
@@ -106,7 +129,9 @@
 
                     <section class="mb-14">
 
-                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]">
+                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]"
+                            data-pt="Radioatividade e os primeiros passos da computação"
+                            data-en="Radioactivity and the early steps of computing">
                             Radioatividade e os primeiros passos da computação
                         </h2>
 
@@ -118,7 +143,9 @@
                                     Marie Curie
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="As pesquisas de Marie Curie sobre radioatividade contribuíram para o desenvolvimento da física nuclear e para aplicações posteriores da radiação na medicina. Seu trabalho transformou a compreensão científica dos fenômenos radioativos."
+                                    data-en="Marie Curie's research on radioactivity contributed to the development of nuclear physics and to later applications of radiation in medicine. Her work transformed the scientific understanding of radioactive phenomena.">
                                     As pesquisas de Marie Curie sobre radioatividade contribuíram para o
                                     desenvolvimento da física nuclear e para aplicações posteriores da
                                     radiação na medicina. Seu trabalho transformou a compreensão científica
@@ -133,7 +160,9 @@
                                     Ada Lovelace
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="Ada Lovelace antecipou a possibilidade de máquinas executarem sequências de instruções, uma ideia fundamental para a computação. Seu trabalho demonstrou que essas máquinas poderiam ir além de cálculos matemáticos."
+                                    data-en="Ada Lovelace anticipated the possibility of machines executing sequences of instructions, a fundamental idea in computing. Her work demonstrated that these machines could do more than mathematical calculations.">
                                     Ada Lovelace antecipou a possibilidade de máquinas executarem sequências
                                     de instruções, uma ideia fundamental para a computação. Seu trabalho
                                     demonstrou que essas máquinas poderiam ir além de cálculos matemáticos.
@@ -147,7 +176,9 @@
                                     Grace Hopper
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="Grace Hopper teve papel importante no desenvolvimento de linguagens de programação e de ferramentas que aproximaram a linguagem dos computadores da linguagem humana, contribuindo para tornar a programação mais acessível."
+                                    data-en="Grace Hopper played an important role in developing programming languages and tools that brought computer language closer to human language, helping make programming more accessible.">
                                     Grace Hopper teve papel importante no desenvolvimento de linguagens de
                                     programação e de ferramentas que aproximaram a linguagem dos computadores
                                     da linguagem humana, contribuindo para tornar a programação mais acessível.
@@ -163,11 +194,15 @@
 
                     <section class="mb-14">
 
-                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]">
+                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]"
+                            data-pt="Mulheres que contribuíram para a exploração espacial"
+                            data-en="Women who contributed to space exploration">
                             Mulheres que contribuíram para a exploração espacial
                         </h2>
 
-                        <p class="mb-8 leading-relaxed text-[#50585A]">
+                        <p class="mb-8 leading-relaxed text-[#50585A]"
+                            data-pt="Na NASA, matemáticas e cientistas tiveram participação fundamental no desenvolvimento dos programas aeroespaciais norte-americanos. Seus cálculos e conhecimentos ajudaram a tornar possíveis importantes missões espaciais."
+                            data-en="At NASA, mathematicians and scientists played a fundamental role in the development of American aerospace programs. Their calculations and knowledge helped make important space missions possible.">
                             Na NASA, matemáticas e cientistas tiveram participação fundamental no desenvolvimento
                             dos programas aeroespaciais norte-americanos. Seus cálculos e conhecimentos ajudaram
                             a tornar possíveis importantes missões espaciais.
@@ -181,7 +216,9 @@
                                     Katherine Johnson
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="Realizou cálculos matemáticos fundamentais para missões espaciais, incluindo o voo orbital de John Glenn em 1962. Seu trabalho foi essencial para a precisão das trajetórias das espaçonaves."
+                                    data-en="She performed essential mathematical calculations for space missions, including John Glenn's orbital flight in 1962. Her work was essential to the accuracy of spacecraft trajectories.">
                                     Realizou cálculos matemáticos fundamentais para missões espaciais,
                                     incluindo o voo orbital de John Glenn em 1962. Seu trabalho foi
                                     essencial para a precisão das trajetórias das espaçonaves.
@@ -195,7 +232,9 @@
                                     Dorothy Vaughan e Mary Jackson
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="Também contribuíram para os programas aeroespaciais norte-americanos. Dorothy Vaughan atuou na área de computação e programação, enquanto Mary Jackson se destacou como engenheira aeroespacial."
+                                    data-en="They also contributed to American aerospace programs. Dorothy Vaughan worked in computing and programming, while Mary Jackson distinguished herself as an aerospace engineer.">
                                     Também contribuíram para os programas aeroespaciais norte-americanos.
                                     Dorothy Vaughan atuou na área de computação e programação, enquanto
                                     Mary Jackson se destacou como engenheira aeroespacial.
@@ -211,7 +250,9 @@
 
                     <section class="mb-14">
 
-                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]">
+                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]"
+                            data-pt="Descobertas sobre o DNA e a genética"
+                            data-en="Discoveries about DNA and genetics">
                             Descobertas sobre o DNA e a genética
                         </h2>
 
@@ -223,7 +264,9 @@
                                     Rosalind Franklin
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="Produziu dados fundamentais para a compreensão da estrutura do DNA. Suas imagens de difração de raios X foram importantes para o avanço das pesquisas sobre a organização dessa molécula."
+                                    data-en="She produced fundamental data for understanding the structure of DNA. Her X-ray diffraction images were important to the advancement of research into the organization of this molecule.">
                                     Produziu dados fundamentais para a compreensão da estrutura do DNA.
                                     Suas imagens de difração de raios X foram importantes para o avanço
                                     das pesquisas sobre a organização dessa molécula.
@@ -237,7 +280,9 @@
                                     Elizabeth Blackburn, Carol Greider e Jack Szostak
                                 </h3>
 
-                                <p class="leading-relaxed text-[#50585A]">
+                                <p class="leading-relaxed text-[#50585A]"
+                                    data-pt="Elizabeth Blackburn, em colaboração com Carol Greider e Jack Szostak, contribuiu para a descoberta da telomerase, trabalho reconhecido com o Nobel de Fisiologia ou Medicina de 2009."
+                                    data-en="Elizabeth Blackburn, in collaboration with Carol Greider and Jack Szostak, contributed to the discovery of telomerase, work recognized with the 2009 Nobel Prize in Physiology or Medicine.">
                                     Elizabeth Blackburn, em colaboração com Carol Greider e Jack Szostak,
                                     contribuiu para a descoberta da telomerase, trabalho reconhecido com
                                     o Nobel de Fisiologia ou Medicina de 2009.
@@ -253,11 +298,15 @@
 
                     <section class="mb-14">
 
-                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]">
+                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]"
+                            data-pt="Pioneiras da ciência brasileira"
+                            data-en="Pioneers of Brazilian science">
                             Pioneiras da ciência brasileira
                         </h2>
 
-                        <p class="mb-6 leading-relaxed text-[#50585A]">
+                        <p class="mb-6 leading-relaxed text-[#50585A]"
+                            data-pt="No Brasil, pesquisadoras também tiveram participação importante na construção do conhecimento científico. Mulheres como Bertha Lutz, Elisa Frota-Pessoa, Sonja Ashauer e Maria Laura Mouzinho Leite Lopes participaram do desenvolvimento da zoologia, da física e da matemática."
+                            data-en="In Brazil, women researchers also played an important role in building scientific knowledge. Women such as Bertha Lutz, Elisa Frota-Pessoa, Sonja Ashauer, and Maria Laura Mouzinho Leite Lopes contributed to the development of zoology, physics, and mathematics.">
                             No Brasil, pesquisadoras também tiveram participação importante na construção
                             do conhecimento científico. Mulheres como Bertha Lutz, Elisa Frota-Pessoa,
                             Sonja Ashauer e Maria Laura Mouzinho Leite Lopes participaram do desenvolvimento
@@ -270,7 +319,9 @@
                                 <h3 class="text-lg font-semibold text-[#285F62]">
                                     Bertha Lutz
                                 </h3>
-                                <p class="mt-2 text-sm leading-relaxed text-[#50585A]">
+                                <p class="mt-2 text-sm leading-relaxed text-[#50585A]"
+                                    data-pt="Cientista e referência na zoologia brasileira, também teve atuação importante na defesa dos direitos das mulheres."
+                                    data-en="A scientist and a leading figure in Brazilian zoology, she also played an important role in defending women's rights.">
                                     Cientista e referência na zoologia brasileira, também teve atuação
                                     importante na defesa dos direitos das mulheres.
                                 </p>
@@ -280,7 +331,9 @@
                                 <h3 class="text-lg font-semibold text-[#285F62]">
                                     Elisa Frota-Pessoa
                                 </h3>
-                                <p class="mt-2 text-sm leading-relaxed text-[#50585A]">
+                                <p class="mt-2 text-sm leading-relaxed text-[#50585A]"
+                                    data-pt="Física brasileira que contribuiu para o desenvolvimento da pesquisa científica no país."
+                                    data-en="A Brazilian physicist who contributed to the development of scientific research in the country.">
                                     Física brasileira que contribuiu para o desenvolvimento da pesquisa
                                     científica no país.
                                 </p>
@@ -290,7 +343,9 @@
                                 <h3 class="text-lg font-semibold text-[#285F62]">
                                     Sonja Ashauer
                                 </h3>
-                                <p class="mt-2 text-sm leading-relaxed text-[#50585A]">
+                                <p class="mt-2 text-sm leading-relaxed text-[#50585A]"
+                                    data-pt="Física brasileira, reconhecida por sua trajetória acadêmica e por sua contribuição à pesquisa em física teórica."
+                                    data-en="A Brazilian physicist recognized for her academic career and contribution to research in theoretical physics.">
                                     Física brasileira, reconhecida por sua trajetória acadêmica e por
                                     sua contribuição à pesquisa em física teórica.
                                 </p>
@@ -300,7 +355,9 @@
                                 <h3 class="text-lg font-semibold text-[#285F62]">
                                     Maria Laura Mouzinho Leite Lopes
                                 </h3>
-                                <p class="mt-2 text-sm leading-relaxed text-[#50585A]">
+                                <p class="mt-2 text-sm leading-relaxed text-[#50585A]"
+                                    data-pt="Matemática e educadora, teve atuação importante no desenvolvimento da educação matemática no Brasil."
+                                    data-en="A mathematician and educator, she played an important role in the development of mathematics education in Brazil.">
                                     Matemática e educadora, teve atuação importante no desenvolvimento
                                     da educação matemática no Brasil.
                                 </p>
@@ -314,11 +371,15 @@
 
                     <section class="mb-16 bg-[#E2E4E3] p-9">
 
-                        <h2 class="mb-5 text-2xl font-bold text-[#343A3C]">
+                        <h2 class="mb-5 text-2xl font-bold text-[#343A3C]"
+                            data-pt="Conquistas que transformam a sociedade"
+                            data-en="Achievements that transform society">
                             Conquistas que transformam a sociedade
                         </h2>
 
-                        <p class="leading-relaxed text-[#50585A]">
+                        <p class="leading-relaxed text-[#50585A]"
+                            data-pt="Essas conquistas não são apenas realizações individuais: representam avanços tecnológicos, novas possibilidades de tratamento, ferramentas de comunicação e novas formas de compreender o universo. Valorizar essas histórias também ajuda meninas e jovens a reconhecerem que podem participar de qualquer área do conhecimento."
+                            data-en="These achievements are not just individual accomplishments: they represent technological advances, new treatment possibilities, communication tools, and new ways of understanding the universe. Valuing these stories also helps girls and young women recognize that they can participate in any field of knowledge.">
                             Essas conquistas não são apenas realizações individuais: representam avanços
                             tecnológicos, novas possibilidades de tratamento, ferramentas de comunicação
                             e novas formas de compreender o universo. Valorizar essas histórias também
@@ -332,7 +393,9 @@
 
                     <section class="border-t border-[#C8CECE] pt-10">
 
-                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]">
+                        <h2 class="mb-6 text-2xl font-bold text-[#343A3C]"
+                            data-pt="Referências"
+                            data-en="References">
                             Referências
                         </h2>
 
@@ -342,7 +405,9 @@
                                 CNPq — Pioneiras da Ciência do Brasil.
                                 <a href="https://memoria.cnpq.br/pioneiras-da-ciencia-do-brasil" target="_blank"
                                     rel="noopener noreferrer"
-                                    class="break-all font-medium text-[#278D8D] underline hover:text-[#285F62]">
+                                    class="break-all font-medium text-[#278D8D] underline hover:text-[#285F62]"
+                                    data-pt="Acessar referência"
+                                    data-en="View reference">
                                     Acessar referência
                                 </a>
                             </li>
@@ -351,7 +416,9 @@
                                 NASA — Katherine Johnson.
                                 <a href="https://www.nasa.gov/people/katherine-johnson/" target="_blank"
                                     rel="noopener noreferrer"
-                                    class="break-all font-medium text-[#278D8D] underline hover:text-[#285F62]">
+                                    class="break-all font-medium text-[#278D8D] underline hover:text-[#285F62]"
+                                    data-pt="Acessar referência"
+                                    data-en="View reference">
                                     Acessar referência
                                 </a>
                             </li>
@@ -360,7 +427,9 @@
                                 Nobel Prize — Nobel de Fisiologia ou Medicina de 2009.
                                 <a href="https://www.nobelprize.org/prizes/medicine/2009/summary/" target="_blank"
                                     rel="noopener noreferrer"
-                                    class="break-all font-medium text-[#278D8D] underline hover:text-[#285F62]">
+                                    class="break-all font-medium text-[#278D8D] underline hover:text-[#285F62]"
+                                    data-pt="Acessar referência"
+                                    data-en="View reference">
                                     Acessar referência
                                 </a>
                             </li>
@@ -377,7 +446,9 @@
                 <footer class="flex justify-center border-t border-[#C8CECE] bg-[#E2E4E3] px-8 py-5">
 
                     <a href="#inicio"
-                        class="rounded-md border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]">
+                        class="rounded-md border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]"
+                        data-pt="Voltar para o topo"
+                        data-en="Back to top">
                         Voltar para o topo
                     </a>
 
@@ -388,6 +459,8 @@
         </div>
 
     </main>
+
+    <script src="../js/idioma.js"></script>
 
 </body>
 

@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -8,7 +7,7 @@
 
     <link href="./output.css" rel="stylesheet">
 
-    <title>Ciência Delas</title>
+    <title>Ciência & Caliban</title>
 </head>
 
 <body class="m-0 bg-[#F1F1EF]">
@@ -20,20 +19,31 @@
 
         <nav class="flex items-center justify-between">
 
-            <a href="./index.html" class="text-lg font-semibold tracking-wide">
-                Projeto Integrador
-            </a>
+            <div class="flex items-center gap-3">
+
+                <a href="./index.html" class="flex items-center">
+                    <img src="./img/logo.png" alt="Logo do Instituto Olivia Caliban" class="h-14 w-14 object-contain">
+                </a>
+
+                <button id="btn-idioma"
+                    class="flex h-14 w-14 items-center justify-center rounded-md bg-[#A9D9D8] text-lg font-bold text-[#343A3C] transition-colors duration-300 hover:bg-[#278D8D]">
+                    EN
+                </button>
+
+            </div>
 
             <div class="flex items-center gap-8 text-sm">
-                <a href="./index.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Início</a>
-                <a href="./sobre.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Sobre</a>
-                <a href="./quem-somos.html" class="transition-colors duration-300 hover:text-[#70BFC0]">Quem Somos</a>
+                <a href="./index.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Início" data-en="Home">Início</a>
+                <a href="./sobre.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Sobre" data-en="About">Sobre</a>
+                <a href="./quem-somos.html" class="transition-colors duration-300 hover:text-[#70BFC0]"
+                    data-pt="Quem Somos" data-en="Our Team">Quem Somos</a>
             </div>
 
         </nav>
 
     </header>
-
 
     <main>
 
@@ -55,19 +65,11 @@
             <!-- conteúdo da capa -->
             <div class="relative z-10 max-w-2xl px-10 pt-16 text-left text-white md:px-12">
 
-                <p class="mb-5 text-sm font-semibold uppercase tracking-[0.3em] text-[#A9D9D8]">
-                    Giovanna · Isabelle · Larissa
-                </p>
-
-                <h1 class="text-5xl font-semibold md:text-7xl">
-                    Ciência Delas
-                </h1>
-
-                <div class="mt-5 h-1 w-36 bg-[#278D8D]"></div>
+                <img src="./img/titulo.png" alt="Ciência & Caliban"
+                    class="w-[700px] max-w-full aspect-[2.4/1] object-cover object-center">
             </div>
 
         </section>
-
 
         <!-- conteúdo principal -->
         <div class="grid grid-cols-[110px_minmax(0,1fr)] items-stretch">
@@ -75,21 +77,21 @@
             <!-- cabeçalho lateral -->
             <aside class="relative h-full border-r border-[#C8CECE] bg-[#E2E4E3]">
 
-                 <nav class="sticky top-20 flex flex-col text-sm font-semibold tracking-wide text-[#285F62]"
+                <nav class="sticky top-20 flex flex-col text-sm font-semibold tracking-wide text-[#285F62]"
                     aria-label="Navegação das partes">
 
-                    <a href="./index.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                    <a href="./index.html" class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Trajetórias" data-en="Journeys">
                         Trajetórias
                     </a>
 
-                    <a href="./parte-2.html"
-                        class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap">
+                    <a href="./parte-2.html" class="border-b border-[#C8CECE] px-3 py-5 whitespace-nowrap"
+                        data-pt="Presença" data-en="Presence">
                         Presença
                     </a>
 
-                    <a href="./parte-3.html"
-                        class="px-3 py-5 whitespace-nowrap">
+                    <a href="./parte-3.html" class="px-3 py-5 whitespace-nowrap"
+                        data-pt="Pesquisa" data-en="Research">
                         Pesquisa
                     </a>
 
@@ -97,24 +99,25 @@
 
             </aside>
 
-
             <!-- conteúdo das páginas -->
             <div class="min-w-0">
 
                 <!-- conteúdo -->
                 <section id="sobre" class="relative z-20 bg-[#F1F1EF] px-8 py-16 md:px-12 md:py-20">
 
-
                     <!-- carrossel de curiosidades -->
                     <div class="mx-auto max-w-6xl">
 
                         <div class="mb-10">
 
-                            <p class="inline-block bg-[#C5DDDC] px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#285F62]">
+                            <p
+                                class="inline-block bg-[#C5DDDC] px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#285F62]"
+                                data-pt="Curiosidades" data-en="Did You Know?">
                                 Curiosidades
                             </p>
 
-                            <h2 class="mt-5 text-3xl font-semibold text-[#343A3C] md:text-4xl">
+                            <h2 class="mt-5 text-3xl font-semibold text-[#343A3C] md:text-4xl"
+                                data-pt="Você sabia?" data-en="Did you know?">
                                 Você sabia?
                             </h2>
 
@@ -122,106 +125,135 @@
 
                         </div>
 
-
                         <div class="overflow-hidden">
 
                             <div id="carrossel" class="flex gap-6">
 
                                 <!-- curiosidade 1: Marie Curie -->
 
-                                <article class="w-[85vw] shrink-0 border border-[#D2D8D7] border-t-4 border-t-[#278D8D] bg-[#E5E6E4] p-6 md:w-[calc((100%-3rem)/3)]">
+                                <article
+                                    class="w-[85vw] shrink-0 border border-[#D2D8D7] border-t-4 border-t-[#278D8D] bg-[#E5E6E4] p-6 md:w-[calc((100%-3rem)/3)]">
 
-                                    <span class="text-sm font-semibold text-[#287477]">
+                                    <span class="text-sm font-semibold text-[#287477]"
+                                        data-pt="01 · Física" data-en="01 · Physics">
                                         01 · Física
                                     </span>
 
-                                    <h3 class="mt-5 text-2xl font-semibold text-[#343A3C]">
+                                    <h3 class="mt-5 text-2xl font-semibold text-[#343A3C]"
+                                        data-pt="Nem o tempo apagou os efeitos de suas pesquisas."
+                                        data-en="Not even time has erased the effects of her research.">
                                         Nem o tempo apagou os efeitos de suas pesquisas.
                                     </h3>
 
-                                    <p class="mt-4 leading-relaxed text-[#50585A]">
-                                        Os cadernos de anotações de Marie Curie, usados há mais de um século, ainda são altamente radioativos 
+                                    <p class="mt-4 leading-relaxed text-[#50585A]"
+                                        data-pt="Os cadernos de anotações de Marie Curie, usados há mais de um século, ainda são altamente radioativos e precisam ser guardados em caixas revestidas de chumbo."
+                                        data-en="Marie Curie's notebooks, used over a century ago, are still highly radioactive and must be stored in lead-lined boxes.">
+                                        Os cadernos de anotações de Marie Curie, usados há mais de um século, ainda são
+                                        altamente radioativos
                                         e precisam ser guardados em caixas revestidas de chumbo.
                                     </p>
 
                                 </article>
 
-
                                 <!-- curiosidade 2: Ada Lovelace -->
 
-                                <article class="w-[85vw] shrink-0 border border-[#D2D8D7] border-t-4 border-t-[#278D8D] bg-[#E5E6E4] p-6 md:w-[calc((100%-3rem)/3)]">
+                                <article
+                                    class="w-[85vw] shrink-0 border border-[#D2D8D7] border-t-4 border-t-[#278D8D] bg-[#E5E6E4] p-6 md:w-[calc((100%-3rem)/3)]">
 
-                                    <span class="text-sm font-semibold text-[#287477]">
+                                    <span class="text-sm font-semibold text-[#287477]"
+                                        data-pt="02 · Computação" data-en="02 · Computing">
                                         02 · Computação
                                     </span>
 
-                                    <h3 class="mt-5 text-2xl font-semibold text-[#343A3C]">
+                                    <h3 class="mt-5 text-2xl font-semibold text-[#343A3C]"
+                                        data-pt="O primeiro algoritmo nasceu antes dos computadores."
+                                        data-en="The first algorithm was created before computers.">
                                         O primeiro algoritmo nasceu antes dos computadores.
                                     </h3>
 
-                                    <p class="mt-4 leading-relaxed text-[#50585A]">
-                                        Antes mesmo da existência dos computadores modernos, Ada Lovelace escreveu um 
-                                        algoritmo para uma máquina que ainda seria construída. Por isso, é considerada 
+                                    <p class="mt-4 leading-relaxed text-[#50585A]"
+                                        data-pt="Antes mesmo da existência dos computadores modernos, Ada Lovelace escreveu um algoritmo para uma máquina que ainda seria construída. Por isso, é considerada a primeira programadora da história."
+                                        data-en="Even before modern computers existed, Ada Lovelace wrote an algorithm for a machine that had yet to be built. For this reason, she is considered the world's first computer programmer.">
+                                        Antes mesmo da existência dos computadores modernos, Ada Lovelace escreveu um
+                                        algoritmo para uma máquina que ainda seria construída. Por isso, é considerada
                                         a primeira programadora da história.
                                     </p>
 
                                 </article>
 
-
                                 <!-- curiosidade 3: Caroline Herschel -->
 
-                                <article class="w-[85vw] shrink-0 border border-[#D2D8D7] border-t-4 border-t-[#278D8D] bg-[#E5E6E4] p-6 md:w-[calc((100%-3rem)/3)]">
+                                <article
+                                    class="w-[85vw] shrink-0 border border-[#D2D8D7] border-t-4 border-t-[#278D8D] bg-[#E5E6E4] p-6 md:w-[calc((100%-3rem)/3)]">
 
-                                    <span class="text-sm font-semibold text-[#287477]">
+                                    <span class="text-sm font-semibold text-[#287477]"
+                                        data-pt="03 · Astronomia" data-en="03 · Astronomy">
                                         03 · Astronomia
                                     </span>
 
-                                    <h3 class="mt-5 text-2xl font-semibold text-[#343A3C]">
+                                    <h3 class="mt-5 text-2xl font-semibold text-[#343A3C]"
+                                        data-pt="Ela encontrou estrelas onde poucos olhavam."
+                                        data-en="She found stars where few people were looking.">
                                         Ela encontrou estrelas onde poucos olhavam.
                                     </h3>
 
-                                    <p class="mt-4 leading-relaxed text-[#50585A]">
-                                        Você sabia que Caroline, além de descobrir oito cometas entre 1786 e 1797, também foi também a primeira mulher a 
+                                    <p class="mt-4 leading-relaxed text-[#50585A]"
+                                        data-pt="Você sabia que Caroline, além de descobrir oito cometas entre 1786 e 1797, também foi a primeira mulher a receber um salário oficial por seu trabalho científico?"
+                                        data-en="Did you know that Caroline discovered eight comets between 1786 and 1797 and was also the first woman to receive an official salary for her scientific work?">
+                                        Você sabia que Caroline, além de descobrir oito cometas entre 1786 e 1797,
+                                        também foi também a primeira mulher a
                                         receber um salário oficial por seu trabalho científico?
                                     </p>
 
                                 </article>
 
-
                                 <!-- curiosidade 4: Jocelyn Bell Burnell -->
 
-                                <article class="w-[85vw] shrink-0 border border-[#D2D8D7] border-t-4 border-t-[#278D8D] bg-[#E5E6E4] p-6 md:w-[calc((100%-3rem)/3)]">
+                                <article
+                                    class="w-[85vw] shrink-0 border border-[#D2D8D7] border-t-4 border-t-[#278D8D] bg-[#E5E6E4] p-6 md:w-[calc((100%-3rem)/3)]">
 
-                                    <span class="text-sm font-semibold text-[#287477]">
+                                    <span class="text-sm font-semibold text-[#287477]"
+                                        data-pt="04 · Astrofísica" data-en="04 · Astrophysics">
                                         04 · Astrofísica
                                     </span>
 
-                                    <h3 class="mt-5 text-2xl font-semibold text-[#343A3C]">
+                                    <h3 class="mt-5 text-2xl font-semibold text-[#343A3C]"
+                                        data-pt="Um sinal misterioso revelou um novo fenômeno no universo."
+                                        data-en="A mysterious signal revealed a new phenomenon in the universe.">
                                         Um sinal misterioso revelou um novo fenômeno no universo.
                                     </h3>
 
-                                    <p class="mt-4 leading-relaxed text-[#50585A]">
-                                        Em 1967, Jocelyn identificou sinais de rádio que vinham de pulsares, estrelas de nêutrons em 
+                                    <p class="mt-4 leading-relaxed text-[#50585A]"
+                                        data-pt="Em 1967, Jocelyn identificou sinais de rádio que vinham de pulsares, estrelas de nêutrons em rápida rotação. Sua descoberta revolucionou a astronomia."
+                                        data-en="In 1967, Jocelyn identified radio signals coming from pulsars, rapidly rotating neutron stars. Her discovery revolutionized astronomy.">
+                                        Em 1967, Jocelyn identificou sinais de rádio que vinham de pulsares, estrelas de
+                                        nêutrons em
                                         rápida rotação. Sua descoberta revolucionou a astronomia.
                                     </p>
 
                                 </article>
 
-
                                 <!-- curiosidade 5: Cecilia Payne-Gaposchkin -->
 
-                                <article class="w-[85vw] shrink-0 border border-[#D2D8D7] border-t-4 border-t-[#278D8D] bg-[#E5E6E4] p-6 md:w-[calc((100%-3rem)/3)]">
+                                <article
+                                    class="w-[85vw] shrink-0 border border-[#D2D8D7] border-t-4 border-t-[#278D8D] bg-[#E5E6E4] p-6 md:w-[calc((100%-3rem)/3)]">
 
-                                    <span class="text-sm font-semibold text-[#287477]">
+                                    <span class="text-sm font-semibold text-[#287477]"
+                                        data-pt="05 · Astronomia" data-en="05 · Astronomy">
                                         05 · Astronomia
                                     </span>
 
-                                    <h3 class="mt-5 text-2xl font-semibold text-[#343A3C]">
+                                    <h3 class="mt-5 text-2xl font-semibold text-[#343A3C]"
+                                        data-pt="Ela descobriu do que as estrelas realmente são feitas."
+                                        data-en="She discovered what stars are really made of.">
                                         Ela descobriu do que as estrelas realmente são feitas.
                                     </h3>
 
-                                    <p class="mt-4 leading-relaxed text-[#50585A]">
-                                        Em 1925, Cecilia demonstrou que as estrelas são compostas principalmente por hidrogênio e hélio. 
+                                    <p class="mt-4 leading-relaxed text-[#50585A]"
+                                        data-pt="Em 1925, Cecilia demonstrou que as estrelas são compostas principalmente por hidrogênio e hélio. Sua conclusão foi inicialmente contestada, mas acabou confirmada."
+                                        data-en="In 1925, Cecilia demonstrated that stars are composed mainly of hydrogen and helium. Her conclusion was initially challenged but was eventually confirmed.">
+                                        Em 1925, Cecilia demonstrou que as estrelas são compostas principalmente por
+                                        hidrogênio e hélio.
                                         Sua conclusão foi inicialmente contestada, mas acabou confirmada.
                                     </p>
 
@@ -233,16 +265,15 @@
 
                     </div>
 
-
                     <div class="mx-auto mt-24 grid max-w-6xl grid-cols-3 gap-6">
 
                         <!-- biografias -->
-                        <a href="./paginas/biografias.html"
-                            class="group col-span-2">
+                        <a href="./paginas/biografias.html" class="group col-span-2">
 
                             <!-- espaço da imagem -->
 
-                            <div class="h-64 w-full overflow-hidden border border-[#C8CECE] border-t-4 border-t-[#278D8D] bg-white transition duration-300">
+                            <div
+                                class="h-64 w-full overflow-hidden border border-[#C8CECE] border-t-4 border-t-[#278D8D] bg-white transition duration-300">
 
                                 <img src="./img/biografia.jpg"
                                     alt="Mulher sentada diante de desenhos técnicos de uma patente"
@@ -250,20 +281,21 @@
 
                             </div>
 
-                            <h2 class="mt-5 text-2xl font-semibold text-[#285F62] transition-colors duration-300 group-hover:text-[#278D8D]">
+                            <h2
+                                class="mt-5 text-2xl font-semibold text-[#285F62] transition-colors duration-300 group-hover:text-[#278D8D]"
+                                data-pt="Biografias" data-en="Biographies">
                                 Biografias
                             </h2>
 
                         </a>
 
-
                         <!-- conquistas femininas -->
-                        <a href="./paginas/conquistas.html"
-                            class="group col-span-1">
+                        <a href="./paginas/conquistas.html" class="group col-span-1">
 
                             <!-- espaço da imagem -->
 
-                            <div class="h-64 w-full overflow-hidden border border-[#C8CECE] border-t-4 border-t-[#278D8D] bg-[#B0D8E9] transition duration-300">
+                            <div
+                                class="h-64 w-full overflow-hidden border border-[#C8CECE] border-t-4 border-t-[#278D8D] bg-[#B0D8E9] transition duration-300">
 
                                 <img src="./img/igualdade.jpg"
                                     alt="Ilustração de uma balança representando a igualdade de direitos"
@@ -271,7 +303,9 @@
 
                             </div>
 
-                            <h2 class="mt-5 text-2xl font-semibold text-[#285F62] transition-colors duration-300 group-hover:text-[#278D8D]">
+                            <h2
+                                class="mt-5 text-2xl font-semibold text-[#285F62] transition-colors duration-300 group-hover:text-[#278D8D]"
+                                data-pt="Conquistas femininas" data-en="Women's Achievements">
                                 Conquistas femininas
                             </h2>
 
@@ -279,14 +313,13 @@
 
                     </div>
 
-
                     <div class="mx-auto mt-24 grid max-w-6xl grid-cols-2 gap-6">
 
                         <!-- mulheres na sociedade contemporânea -->
-                        <a href="./paginas/sociedade.html"
-                            class="group">
+                        <a href="./paginas/sociedade.html" class="group">
 
-                            <div class="h-64 overflow-hidden border border-[#C8CECE] border-t-4 border-t-[#278D8D] bg-[#94C6D1] transition duration-300">
+                            <div
+                                class="h-64 overflow-hidden border border-[#C8CECE] border-t-4 border-t-[#278D8D] bg-[#94C6D1] transition duration-300">
 
                                 <img src="./img/mulheres-sociedade.jpg"
                                     alt="Duas pesquisadoras trabalhando em um laboratório, cercadas por equipamentos e ilustrações científicas"
@@ -294,18 +327,20 @@
 
                             </div>
 
-                            <h2 class="mt-5 text-2xl font-semibold text-[#285F62] transition-colors duration-300 group-hover:text-[#278D8D]">
+                            <h2
+                                class="mt-5 text-2xl font-semibold text-[#285F62] transition-colors duration-300 group-hover:text-[#278D8D]"
+                                data-pt="Mulheres na sociedade contemporânea"
+                                data-en="Women in Contemporary Society">
                                 Mulheres na sociedade contemporânea
                             </h2>
 
                         </a>
 
-
                         <!-- direitos e políticas para as mulheres -->
-                        <a href="./paginas/direitos.html"
-                            class="group">
+                        <a href="./paginas/direitos.html" class="group">
 
-                            <div class="h-64 overflow-hidden border border-[#C8CECE] border-t-4 border-t-[#278D8D] bg-white transition duration-300">
+                            <div
+                                class="h-64 overflow-hidden border border-[#C8CECE] border-t-4 border-t-[#278D8D] bg-white transition duration-300">
 
                                 <img src="./img/direitos.jpg"
                                     alt="Punhos erguidos em uma manifestação por direitos e igualdade"
@@ -313,7 +348,10 @@
 
                             </div>
 
-                            <h2 class="mt-5 text-2xl font-semibold text-[#285F62] transition-colors duration-300 group-hover:text-[#278D8D]">
+                            <h2
+                                class="mt-5 text-2xl font-semibold text-[#285F62] transition-colors duration-300 group-hover:text-[#278D8D]"
+                                data-pt="Direitos e políticas públicas para mulheres"
+                                data-en="Women's Rights and Public Policies">
                                 Direitos e políticas públicas para mulheres
                             </h2>
 
@@ -323,12 +361,12 @@
 
                 </section>
 
-
                 <!-- voltar para o topo -->
                 <footer class="flex justify-center border-t border-[#C8CECE] bg-[#E2E4E3] px-8 py-5">
 
                     <a href="#inicio"
-                        class="rounded-md border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]">
+                        class="rounded-md border border-[#285F62] bg-[#285F62] px-5 py-3 text-sm font-semibold tracking-wide text-white transition-colors duration-300 hover:bg-[#278D8D] hover:border-[#278D8D]"
+                        data-pt="Voltar para o topo" data-en="Back to top">
                         Voltar para o topo
                     </a>
 
@@ -340,9 +378,9 @@
 
     </main>
 
-
     <!-- JavaScript -->
     <script src="./js/script.js"></script>
+    <script src="./js/idioma.js"></script>
 
 </body>
 
